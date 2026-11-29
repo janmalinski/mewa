@@ -1,9 +1,9 @@
 /* eslint-disable */
-export default {
+module.exports = {
   displayName: 'common-ui',
   preset: '../../jest.preset.js',
   globals: {
-    NODE_ENV: 'test'
+    NODE_ENV: 'test',
   },
   testEnvironment: 'jsdom',
   transform: {
@@ -12,5 +12,5 @@ export default {
   },
   moduleFileExtensions: ['ts', 'tsx', 'js', 'jsx'],
   coverageDirectory: '../../coverage/libs/common-ui',
-  setupFilesAfterEnv: ['./jest.setup.ts']
+  setupFilesAfterEnv: ['./jest.setup.ts'],
 };
