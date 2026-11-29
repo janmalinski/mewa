@@ -41,27 +41,25 @@
       }
     },
     "storybook": {
-      "executor": "@nx/storybook:storybook",
+      "executor": "nx:run-commands",
       "options": {
-        "port": 4400,
-        "configDir": "apps/frontend/.storybook"
+        "command": "storybook dev -p 4400 -c apps/frontend/.storybook"
       },
       "configurations": {
         "ci": {
-          "quiet": true
+          "command": "storybook dev -p 4400 -c apps/frontend/.storybook --quiet"
         }
       }
     },
     "build-storybook": {
-      "executor": "@nx/storybook:build",
-      "outputs": ["{options.outputDir}"],
+      "executor": "nx:run-commands",
+      "outputs": ["{workspaceRoot}/dist/storybook/frontend"],
       "options": {
-        "outputDir": "dist/storybook/frontend",
-        "configDir": "apps/frontend/.storybook"
+        "command": "storybook build -c apps/frontend/.storybook -o dist/storybook/frontend"
       },
       "configurations": {
         "ci": {
-          "quiet": true
+          "command": "storybook build -c apps/frontend/.storybook -o dist/storybook/frontend --quiet"
         }
       }
     }

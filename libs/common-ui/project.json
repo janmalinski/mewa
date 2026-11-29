@@ -15,27 +15,25 @@
       }
     },
     "storybook": {
-      "executor": "@nx/storybook:storybook",
+      "executor": "nx:run-commands",
       "options": {
-        "port": 4600,
-        "configDir": "libs/common-ui/.storybook"
+        "command": "storybook dev -p 4600 -c libs/common-ui/.storybook"
       },
       "configurations": {
         "ci": {
-          "quiet": true
+          "command": "storybook dev -p 4600 -c libs/common-ui/.storybook --quiet"
         }
       }
     },
     "build-storybook": {
-      "executor": "@nx/storybook:build",
-      "outputs": ["{options.outputDir}"],
+      "executor": "nx:run-commands",
+      "outputs": ["{workspaceRoot}/dist/storybook/common-ui"],
       "options": {
-        "outputDir": "dist/storybook/common-ui",
-        "configDir": "libs/common-ui/.storybook"
+        "command": "storybook build -c libs/common-ui/.storybook -o dist/storybook/common-ui"
       },
       "configurations": {
         "ci": {
-          "quiet": true
+          "command": "storybook build -c libs/common-ui/.storybook -o dist/storybook/common-ui --quiet"
         }
       }
     }

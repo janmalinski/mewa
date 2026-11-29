@@ -8,7 +8,7 @@ const config: StorybookConfig = {
     getAbsolutePath("@storybook/addon-a11y"),
     getAbsolutePath("@storybook/addon-links"),
     getAbsolutePath("storybook-dark-mode"),
-    getAbsolutePath("@storybook/addon-styling"),
+    getAbsolutePath("@storybook/addon-themes"),
     getAbsolutePath("@storybook/addon-mcp"),
     getAbsolutePath("@storybook/addon-docs")
   ],

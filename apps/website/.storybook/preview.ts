@@ -1,5 +1,5 @@
 import type { Preview } from '@storybook/nextjs';
-import { withThemeByClassName } from '@storybook/addon-styling';
+import { withThemeByClassName } from '@storybook/addon-themes';
 
 import '../app/styles.css';
 
