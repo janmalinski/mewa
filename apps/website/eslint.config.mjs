@@ -42,6 +42,6 @@ export default [
     rules: {},
   },
   {
-    ignores: ['.next/**/*'],
+    ignores: ['**/.next/**', '**/next-env.d.ts'],
   },
 ];

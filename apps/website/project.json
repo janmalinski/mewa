@@ -26,10 +26,6 @@
         "buildTarget": "website:build:production"
       }
     },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
-    },
     "storybook": {
       "executor": "@nx/storybook:storybook",
       "options": {
