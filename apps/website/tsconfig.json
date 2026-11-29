@@ -33,7 +33,9 @@
     "src/**/*.spec.ts",
     "src/**/*.test.ts",
     "**/*.stories.ts",
-    "**/*.stories.js"
+    "**/*.stories.js",
+    "**/*.stories.tsx",
+    "**/*.stories.jsx"
   ],
   "references": [
     {

@@ -1,0 +1,35 @@
+[19:08:39.866] [INFO] Running automigrations
+[19:08:39.868] [DEBUG] Extracting storybook data...
+[19:08:39.868] [DEBUG] Getting Storybook info...
+[19:08:39.871] [ERROR] [38;2;241;97;97mSB_CORE-SERVER_0007 (MainFileEvaluationError): Storybook couldn't evaluate your libs/common-ui/.storybook/main.ts file.
+
+Original error:
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@storybook/addon-mcp' imported from /libs/common-ui/.storybook/main.ts
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:314:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:855:18)
+    at defaultResolve (node:internal/modules/esm/resolve:985:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30)
+    at handleMessage (node:internal/modules/esm/worker:199:24)
+    at Immediate.checkForMessages (node:internal/modules/esm/worker:141:28)
+    at process.processImmediate (node:internal/timers:484:21)[39m
+    at loadMainConfig (file:///Users/janmalinski/Library/Caches/pnpm/dlx/4c4fce884050e1477cb4e1babc0f41051a9ab7fe00d9261436efe27c05cefe33/1a2287e55aa-bac8/node_modules/.pnpm/storybook@10.6.9_prettier@3.10.1_react@19.3.1/node_modules/storybook/dist/_node-chunks/chunk-EGUEYIDV.js:14427:11)
+    at async getStorybookInfo (file:///Users/janmalinski/Library/Caches/pnpm/dlx/4c4fce884050e1477cb4e1babc0f41051a9ab7fe00d9261436efe27c05cefe33/1a2287e55aa-bac8/node_modules/.pnpm/storybook@10.6.9_prettier@3.10.1_react@19.3.1/node_modules/storybook/dist/_node-chunks/chunk-EGUEYIDV.js:14518:59)
+    at async getStorybookData (file:///Users/janmalinski/Library/Caches/pnpm/dlx/4c4fce884050e1477cb4e1babc0f41051a9ab7fe00d9261436efe27c05cefe33/1a2287e55aa-bac8/node_modules/.pnpm/storybook@10.6.9_prettier@3.10.1_react@19.3.1/node_modules/storybook/dist/_node-chunks/chunk-L53QRXMV.js:71:7)
+    at async doAutomigrate (file:///Users/janmalinski/Library/Caches/pnpm/dlx/4c4fce884050e1477cb4e1babc0f41051a9ab7fe00d9261436efe27c05cefe33/1a2287e55aa-bac8/node_modules/.pnpm/@storybook+cli@10.6.9_prettier@3.10.1_react@19.3.1/node_modules/@storybook/cli/dist/_node-chunks/run-UJTZHTN4.js:9228:7)
+    at async file:///Users/janmalinski/Library/Caches/pnpm/dlx/4c4fce884050e1477cb4e1babc0f41051a9ab7fe00d9261436efe27c05cefe33/1a2287e55aa-bac8/node_modules/.pnpm/@storybook+cli@10.6.9_prettier@3.10.1_react@19.3.1/node_modules/@storybook/cli/dist/_node-chunks/run-UJTZHTN4.js:11526:90
+    at async withTelemetry (file:///Users/janmalinski/Library/Caches/pnpm/dlx/4c4fce884050e1477cb4e1babc0f41051a9ab7fe00d9261436efe27c05cefe33/1a2287e55aa-bac8/node_modules/.pnpm/storybook@10.6.9_prettier@3.10.1_react@19.3.1/node_modules/storybook/dist/_node-chunks/chunk-D3D6PF2F.js:142:12)
+[19:08:40.612] [ERROR] SB_CORE-SERVER_0007 (MainFileEvaluationError): Storybook couldn't evaluate your libs/common-ui/.storybook/main.ts file.
+
+Original error:
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@storybook/addon-mcp' imported from /libs/common-ui/.storybook/main.ts
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:314:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:855:18)
+    at defaultResolve (node:internal/modules/esm/resolve:985:11)
+    at nextResolve (node:internal/modules/esm/hooks:748:28)
+    at Hooks.resolve (node:internal/modules/esm/hooks:240:30)
+    at handleMessage (node:internal/modules/esm/worker:199:24)
+    at Immediate.checkForMessages (node:internal/modules/esm/worker:141:28)
+    at process.processImmediate (node:internal/timers:484:21)
