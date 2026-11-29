@@ -6,65 +6,33 @@
   "tags": [],
   "targets": {
     "build": {
-      "executor": "@nx/vite:build",
-      "outputs": ["{options.outputPath}"],
-      "defaultConfiguration": "production",
+      "outputs": [
+        "{projectRoot}/{options.outDir}",
+        "{workspaceRoot}/dist/apps/frontend"
+      ],
       "options": {
-        "outputPath": "dist/apps/frontend"
-      },
-      "configurations": {
-        "development": {
-          "mode": "development"
-        },
-        "production": {
-          "mode": "production"
-        }
+        "outDir": "../../dist/apps/frontend"
       }
     },
     "serve": {
-      "executor": "@nx/vite:dev-server",
       "defaultConfiguration": "development",
-      "options": {
-        "buildTarget": "frontend:build",
-        "proxyConfig": "apps/frontend/proxy.conf.json"
-      },
       "configurations": {
-        "development": {
-          "buildTarget": "frontend:build:development",
-          "hmr": true
-        },
-        "production": {
-          "buildTarget": "frontend:build:production",
-          "hmr": false
-        }
+        "development": {},
+        "production": {}
       }
     },
     "preview": {
-      "executor": "@nx/vite:preview-server",
       "defaultConfiguration": "development",
-      "dependsOn": ["build"],
-      "options": {
-        "buildTarget": "frontend:build"
-      },
       "configurations": {
-        "development": {
-          "buildTarget": "frontend:build:development"
-        },
-        "production": {
-          "buildTarget": "frontend:build:production"
-        }
+        "development": {},
+        "production": {}
       }
     },
     "test": {
-      "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/apps/frontend"],
-      "options": {
-        "jestConfig": "apps/frontend/jest.config.ts"
-      }
-    },
-    "lint": {
-      "executor": "@nx/eslint:lint",
-      "outputs": ["{options.outputFile}"]
+      "outputs": [
+        "{workspaceRoot}/coverage/apps/frontend",
+        "{workspaceRoot}/coverage/libs/common-ui"
+      ]
     },
     "serve-static": {
       "executor": "@nx/web:file-server",

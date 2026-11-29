@@ -9,20 +9,20 @@ importers:
   .:
     dependencies:
       '@nestjs/common':
-        specifier: ^10.0.2
-        version: 10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2)
+        specifier: ^11.2.12
+        version: 11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^10.0.2
-        version: 10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/platform-express@10.4.22)(encoding@0.1.13)(reflect-metadata@0.1.14)(rxjs@7.8.2)
+        specifier: ^11.2.12
+        version: 11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@11.2.12)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/event-emitter':
-        specifier: ^2.0.2
-        version: 2.1.1(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@10.4.22)
+        specifier: ^3.1.0
+        version: 3.1.0(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.2.12)
       '@nestjs/platform-express':
-        specifier: ^10.0.2
-        version: 10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@10.4.22)
+        specifier: ^11.2.12
+        version: 11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.2.12)
       '@nestjs/typeorm':
-        specifier: ^10.0.0
-        version: 10.0.2(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@10.4.22)(reflect-metadata@0.1.14)(rxjs@7.8.2)(typeorm@0.3.31(babel-plugin-macros@3.1.0)(pg@8.23.1)(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))
+        specifier: ^11.0.3
+        version: 11.0.3(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.2.12)(reflect-metadata@0.2.2)(rxjs@7.8.2)(typeorm@0.3.31(babel-plugin-macros@3.1.0)(pg@8.23.1)(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))
       '@swc/helpers':
         specifier: 0.5.24
         version: 0.5.24
@@ -54,8 +54,8 @@ importers:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
       reflect-metadata:
-        specifier: ^0.1.13
-        version: 0.1.14
+        specifier: ^0.2.2
+        version: 0.2.2
       rxjs:
         specifier: ^7.8.0
         version: 7.8.2
@@ -82,53 +82,53 @@ importers:
         specifier: ^9.8.0
         version: 9.9.1
       '@nestjs/schematics':
-        specifier: 11.1.0
+        specifier: ^11
         version: 11.1.0(prettier@2.8.8)(typescript@6.0.3)
       '@nestjs/testing':
-        specifier: ^10.0.2
-        version: 10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@10.4.22)(@nestjs/platform-express@10.4.22)
+        specifier: ^11.2.12
+        version: 11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.2.12)(@nestjs/platform-express@11.2.12)
       '@nx/cypress':
-        specifier: 23.3.3
-        version: 23.3.3(8ff45af9a16cd7414fea69b608895192)
+        specifier: 24.1.0
+        version: 24.1.0(317442a06b2d6e449c2caf27e318928f)
       '@nx/eslint':
-        specifier: 23.3.3
-        version: 23.3.3(5939e4cae7e8c60c8fa52d6143be8cec)
+        specifier: 24.1.0
+        version: 24.1.0(052bb9f2002b0d1e485b3d6949475ede)
       '@nx/eslint-plugin':
-        specifier: 23.3.3
-        version: 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@typescript-eslint/parser@8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3))(eslint-config-prettier@10.1.9(eslint@9.9.1(jiti@2.4.2)))(eslint@9.9.1(jiti@2.4.2))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)
+        specifier: 24.1.0
+        version: 24.1.0(@babel/traverse@7.29.16)(@eslint/js@9.9.1)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@typescript-eslint/parser@8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3))(eslint-config-prettier@10.1.9(eslint@9.9.1(jiti@2.4.2)))(eslint@9.9.1(jiti@2.4.2))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript-eslint@8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3))(typescript@6.0.3)
       '@nx/jest':
-        specifier: 23.3.3
-        version: 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)
+        specifier: 24.1.0
+        version: 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)
       '@nx/js':
-        specifier: 23.3.3
-        version: 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+        specifier: 24.1.0
+        version: 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
       '@nx/nest':
-        specifier: 23.3.3
-        version: 23.3.3(9535eaa83cdbf55abf5c5226d4aa4b09)
+        specifier: 24.1.0
+        version: 24.1.0(4a3afac3f0ee0e015580d9c22ba71139)
       '@nx/next':
-        specifier: 23.3.3
-        version: 23.3.3(460bbcbf1d0736ad6e79c3db5bda7c23)
+        specifier: 24.1.0
+        version: 24.1.0(009f02ab5326609cf73db20d38fbac90)
       '@nx/node':
-        specifier: 23.3.3
-        version: 23.3.3(08a049f27eebf8e24fc7d3589ce169bb)
+        specifier: 24.1.0
+        version: 24.1.0(ec172accfa6bae062cddb1e833f42f10)
       '@nx/react':
-        specifier: 23.3.3
-        version: 23.3.3(a65287865c96a32d3fb87a82dffce160)
+        specifier: 24.1.0
+        version: 24.1.0(a640e0882cd41c95f3ccc9acb4033ebd)
       '@nx/storybook':
         specifier: ^24.1.0
-        version: 24.1.0(433f7e2329686a5af78edca9d9940471)
+        version: 24.1.0(57bffbe667d9eeff87890014354f2714)
       '@nx/vite':
-        specifier: 23.3.3
-        version: 23.3.3(@babel/traverse@7.29.16)(@nx/eslint@23.3.3(5939e4cae7e8c60c8fa52d6143be8cec))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)
+        specifier: 24.1.0
+        version: 24.1.0(@babel/traverse@7.29.16)(@nx/eslint@24.1.0(052bb9f2002b0d1e485b3d6949475ede))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)
       '@nx/vitest':
-        specifier: 23.3.3
-        version: 23.3.3(@babel/traverse@7.29.16)(@nx/eslint@23.3.3(5939e4cae7e8c60c8fa52d6143be8cec))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)
+        specifier: 24.1.0
+        version: 24.1.0(@babel/traverse@7.29.16)(@nx/eslint@24.1.0(052bb9f2002b0d1e485b3d6949475ede))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)
       '@nx/webpack':
-        specifier: 23.3.3
-        version: 23.3.3(@babel/traverse@7.29.16)(@rspack/core@1.6.8(@swc/helpers@0.5.24))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(esbuild@0.18.20)(html-webpack-plugin@5.6.8(@rspack/core@1.6.8(@swc/helpers@0.5.24))(webpack@5.113.0))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(webpack-cli@7.3.1)(webpack-dev-server@5.2.7)(webpack@5.113.0)
+        specifier: 24.1.0
+        version: 24.1.0(@babel/traverse@7.29.16)(@rspack/core@1.6.8(@swc/helpers@0.5.24))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(esbuild@0.18.20)(html-webpack-plugin@5.6.8(@rspack/core@1.6.8(@swc/helpers@0.5.24))(webpack@5.113.0))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(webpack-cli@7.3.1)(webpack-dev-server@5.2.7)(webpack@5.113.0)
       '@nx/workspace':
-        specifier: 23.3.3
-        version: 23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24))
+        specifier: 24.1.0
+        version: 24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3)
       '@storybook/addon-a11y':
         specifier: ^10.6.9
         version: 10.6.9(storybook@10.6.9(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1))
@@ -265,8 +265,8 @@ importers:
         specifier: ~22.1.0
         version: 22.1.0
       nx:
-        specifier: 23.3.3
-        version: 23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24))
+        specifier: 24.1.0
+        version: 24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3)
       postcss:
         specifier: ^8.4.27
         version: 8.5.34
@@ -1607,10 +1607,6 @@ packages:
       node-notifier:
         optional: true
 
-  '@jest/diff-sequences@30.0.1':
-    resolution: {integrity: sha512-n5H8QLDJ47QqbCNn5SuFjCRDrOLEZ0h8vAHCK5RL9Ls7Xa8AQLa/YxAc9UjFqoEDM48muwtBGjtMY5cr0PLDCw==}
-    engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
-
   '@jest/diff-sequences@30.3.0':
     resolution: {integrity: sha512-cG51MVnLq1ecVUaQ3fr6YuuAOitHK1S4WUJHnsPFE/quQr33ADUx1FfrTCpMCRxvy0Yr9BThKpDjSlcTi91tMA==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
@@ -1703,15 +1699,6 @@ packages:
 
   '@jest/reporters@30.3.0':
     resolution: {integrity: sha512-a09z89S+PkQnL055bVj8+pe2Caed2PBOaczHcXCykW5ngxX9EWx/1uAwncxc/HiU0oZqfwseMjyhxgRjS49qPw==}
-    engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
-    peerDependencies:
-      node-notifier: ^8.0.1 || ^9.0.0 || ^10.0.0
-    peerDependenciesMeta:
-      node-notifier:
-        optional: true
-
-  '@jest/reporters@30.5.2':
-    resolution: {integrity: sha512-ev6E9iG73twQcfAfoTnviuYkr3yOrYbzAtMFCimv2fxHXPIp9PBt2u1wNMt0aYWgl8FPwIcS8oqRJg6alnht4Q==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
     peerDependencies:
       node-notifier: ^8.0.1 || ^9.0.0 || ^10.0.0
@@ -2116,11 +2103,11 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3
 
-  '@nestjs/common@10.4.22':
-    resolution: {integrity: sha512-fxJ4v85nDHaqT1PmfNCQ37b/jcv2OojtXTaK1P2uAXhzLf9qq6WNUOFvxBrV4fhQek1EQoT1o9oj5xAZmv3NRw==}
+  '@nestjs/common@11.2.12':
+    resolution: {integrity: sha512-MEhkx87c5yx4hXo1Hm+Mt5CMdY/unJ9cYrcyWss6QyzRDcpiZ6WTTEG35nGM6Ib//YZ487Rdcp5oVYzCbz9/CQ==}
     peerDependencies:
-      class-transformer: '*'
-      class-validator: '*'
+      class-transformer: '>=0.4.1'
+      class-validator: '>=0.13.2'
       reflect-metadata: ^0.1.12 || ^0.2.0
       rxjs: ^7.1.0
     peerDependenciesMeta:
@@ -2129,13 +2116,14 @@ packages:
       class-validator:
         optional: true
 
-  '@nestjs/core@10.4.22':
-    resolution: {integrity: sha512-6IX9+VwjiKtCjx+mXVPncpkQ5ZjKfmssOZPFexmT+6T9H9wZ3svpYACAo7+9e7Nr9DZSoRZw3pffkJP7Z0UjaA==}
+  '@nestjs/core@11.2.12':
+    resolution: {integrity: sha512-PEhw6Fn98YwxiCkeoDrdzSocagMHCm4ZklK4hv+bXECeK2lOzHdKXPDAHGjFNcFXYtZpAn0KXL4P+W1d8S2X5w==}
+    engines: {node: '>= 20'}
     peerDependencies:
-      '@nestjs/common': ^10.0.0
-      '@nestjs/microservices': ^10.0.0
-      '@nestjs/platform-express': ^10.0.0
-      '@nestjs/websockets': ^10.0.0
+      '@nestjs/common': ^11.0.0
+      '@nestjs/microservices': ^11.0.0
+      '@nestjs/platform-express': ^11.0.0
+      '@nestjs/websockets': ^11.0.0
       reflect-metadata: ^0.1.12 || ^0.2.0
       rxjs: ^7.1.0
     peerDependenciesMeta:
@@ -2146,17 +2134,17 @@ packages:
       '@nestjs/websockets':
         optional: true
 
-  '@nestjs/event-emitter@2.1.1':
-    resolution: {integrity: sha512-6L6fBOZTyfFlL7Ih/JDdqlCzZeCW0RjCX28wnzGyg/ncv5F/EOeT1dfopQr1loBRQ3LTgu8OWM7n4zLN4xigsg==}
+  '@nestjs/event-emitter@3.1.0':
+    resolution: {integrity: sha512-DOY/4XBGyIjYyOJKkO6jl1kzFE0ZfX0wV+M2HR5NWymPT9Z0zdCEcZGxTXXkoMRwPtglnvCGJALSjOpXPIcM3g==}
     peerDependencies:
-      '@nestjs/common': ^8.0.0 || ^9.0.0 || ^10.0.0
-      '@nestjs/core': ^8.0.0 || ^9.0.0 || ^10.0.0
+      '@nestjs/common': ^10.0.0 || ^11.0.0
+      '@nestjs/core': ^10.0.0 || ^11.0.0
 
-  '@nestjs/platform-express@10.4.22':
-    resolution: {integrity: sha512-ySSq7Py/DFozzZdNDH67m/vHoeVdphDniWBnl6q5QVoXldDdrZIHLXLRMPayTDh5A95nt7jjJzmD4qpTbNQ6tA==}
+  '@nestjs/platform-express@11.2.12':
+    resolution: {integrity: sha512-tszJtrWLoZ3oZoabbvY8TVoEi4YdYwU/w6yejd883nVZYBsgeOzIQqApom6+7/aprR5p1zfk0za3VyapS0epSg==}
     peerDependencies:
-      '@nestjs/common': ^10.0.0
-      '@nestjs/core': ^10.0.0
+      '@nestjs/common': ^11.0.0
+      '@nestjs/core': ^11.0.0
 
   '@nestjs/schematics@11.1.0':
     resolution: {integrity: sha512-lVxGZ46tcdItFMoXr6vyKWlnOsm1SZm/GUqAEDvy2RL4Q4O+3bkziAhrO7Y8JLssFUUvNFEGqAizI52WAxhjDw==}
@@ -2167,27 +2155,27 @@ packages:
       prettier:
         optional: true
 
-  '@nestjs/testing@10.4.22':
-    resolution: {integrity: sha512-HO9aPus3bAedAC+jKVAA8jTdaj4fs5M9fing4giHrcYV2txe9CvC1l1WAjwQ9RDhEHdugjY4y+FZA/U/YqPZrA==}
+  '@nestjs/testing@11.2.12':
+    resolution: {integrity: sha512-4vKx8v551Fl8RgC9YaVCwvQr5WU3mRsT0Q/F5RRdnbPEAuKSKDZAVHAbylYk7bKA1rIHBzIYycyYlZZDCIrA0A==}
     peerDependencies:
-      '@nestjs/common': ^10.0.0
-      '@nestjs/core': ^10.0.0
-      '@nestjs/microservices': ^10.0.0
-      '@nestjs/platform-express': ^10.0.0
+      '@nestjs/common': ^11.0.0
+      '@nestjs/core': ^11.0.0
+      '@nestjs/microservices': ^11.0.0
+      '@nestjs/platform-express': ^11.0.0
     peerDependenciesMeta:
       '@nestjs/microservices':
         optional: true
       '@nestjs/platform-express':
         optional: true
 
-  '@nestjs/typeorm@10.0.2':
-    resolution: {integrity: sha512-H738bJyydK4SQkRCTeh1aFBxoO1E9xdL/HaLGThwrqN95os5mEyAtK7BLADOS+vldP4jDZ2VQPLj4epWwRqCeQ==}
+  '@nestjs/typeorm@11.0.3':
+    resolution: {integrity: sha512-zJ+E5l7auVVA7c0PsvcMdyvRPKTUqU5s2ToYmOA2QEsXQ42qbUGtK4+1HlRfpHqBkCSXP+phiH4luvf9DyJNog==}
     peerDependencies:
-      '@nestjs/common': ^8.0.0 || ^9.0.0 || ^10.0.0
-      '@nestjs/core': ^8.0.0 || ^9.0.0 || ^10.0.0
+      '@nestjs/common': ^10.0.0 || ^11.0.0
+      '@nestjs/core': ^10.0.0 || ^11.0.0
       reflect-metadata: ^0.1.13 || ^0.2.0
       rxjs: ^7.2.0
-      typeorm: ^0.3.0
+      typeorm: ^0.3.0 || ^1.0.0-dev
 
   '@next/env@15.5.29':
     resolution: {integrity: sha512-9SrTiTsgORa+KfhlXXAGC1eSs847E+d2MQTPUX+n7R5XA8g/B6ZitfL6GoYHNMLwG3Hzs1wjDH0/ME5WrGMqBQ==}
@@ -2267,53 +2255,41 @@ packages:
     resolution: {integrity: sha512-nn5ozdjYQpUCZlWGuxcJY/KpxkWQs4DcbMCmKojjyrYDEAGy4Ce19NN4v5MduafTwJlbKc99UA8YhSVqq9yPZA==}
     engines: {node: '>=12.4.0'}
 
-  '@nuxtjs/opencollective@0.3.2':
-    resolution: {integrity: sha512-um0xL3fO7Mf4fDxcqx9KryrB7zgRM5JSlvGN5AGkP6JLM5XEKyjeAiPbNxdXVXQ16isuAhYpvP88NgL2BGd6aA==}
-    engines: {node: '>=8.0.0', npm: '>=5.0.0'}
-    hasBin: true
-
-  '@nx/cypress@23.3.3':
-    resolution: {integrity: sha512-ak/NDl2yr6gFDOuV3x05kLShfdexJiSxz7KCFqm6LePIZzy05D4AScuykRuUMr1r/ps+87Ps5d+zcRfskym1rw==}
+  '@nx/cypress@24.1.0':
+    resolution: {integrity: sha512-ii3k9LRRPeE3xSf01q6ly8ntIL+2zdX7u7fc7E1JrMSXLhox2Bl8HH9jQwsbs8qGEp6WhGh/wKT88YdplwKPdA==}
     peerDependencies:
       cypress: '>= 13 < 17'
     peerDependenciesMeta:
       cypress:
         optional: true
 
-  '@nx/devkit@23.3.3':
-    resolution: {integrity: sha512-NPGy22xMlQCyypy6SBB79rfzVfQM0OKIxOGCUEydPX6tZ24kSs4XdVFZiIOxc740bxWMzHJjRp+maLwHcLZKPQ==}
-    peerDependencies:
-      nx: '>= 22 <= 24 || ^23.0.0-0'
-
   '@nx/devkit@24.1.0':
     resolution: {integrity: sha512-PTKU2Er+++6KBcNe6+RWUt/FYs6snrxRW/k8pPIv3dl6Lrp2eObdRjnq1r5zjvsjDvDJ/CYDesQ4hPgSnk9mQg==}
     peerDependencies:
       nx: '>= 23 <= 25 || ^24.0.0-0'
 
-  '@nx/docker@23.3.3':
-    resolution: {integrity: sha512-F+MJ3RzVvHIWyIYwPGSvD7Jt0sy02Pt+abjPbQlhRaYk7uAyv+sduJonPj/WmNmkCnmxvL1bz/6Nu98TVRZ1ng==}
+  '@nx/docker@24.1.0':
+    resolution: {integrity: sha512-WNiYKeUt1TfA6ItoKhE2ZHpNsLZiJvuK+98EpArvdRyJ/A1EoN8BryL0x9WTLnHGbZxtz4+auQlnInWwwEYaRQ==}
 
-  '@nx/eslint-plugin@23.3.3':
-    resolution: {integrity: sha512-jr9CpseteBcyX9aUa2ulpKFQGVAFLwo7p0yEVbRsvpVRx2K7f6MhZpd0+4kMSJsejulUW9kmMY5P+BEorl7RHQ==}
+  '@nx/eslint-plugin@24.1.0':
+    resolution: {integrity: sha512-SisjLrL8eV9dP+nc1KPtHHqkwbDT69xQYNvScx1YM4T/15nzf7SVAd6ooVmuOzTxct39MS5MwPnWPsfGv+6QIw==}
     peerDependencies:
+      '@eslint/js': ^9.0.0 || ^10.0.0
       '@typescript-eslint/parser': ^8.0.0
+      eslint: ^9.0.0 || ^10.0.0
       eslint-config-prettier: ^10.0.0
+      typescript: ^5.8.0 || ^6.0.0
+      typescript-eslint: ^8.0.0
     peerDependenciesMeta:
+      '@eslint/js':
+        optional: true
       '@typescript-eslint/parser':
         optional: true
       eslint-config-prettier:
         optional: true
-
-  '@nx/eslint@23.3.3':
-    resolution: {integrity: sha512-wLDLyKKZZADjBBDly+umofyaHUyMbHc63rBvyG0NndFsGmzRTGNzNQX8YFUHp3Bp2Y8fyGvAselV6lhwEn3yhQ==}
-    peerDependencies:
-      '@nx/jest': 23.3.3
-      '@zkochan/js-yaml': 0.0.7
-      eslint: ^9.0.0 || ^10.0.0
-    peerDependenciesMeta:
-      '@nx/jest':
+      typescript:
         optional: true
-      '@zkochan/js-yaml':
+      typescript-eslint:
         optional: true
 
   '@nx/eslint@24.1.0':
@@ -2328,26 +2304,18 @@ packages:
       '@zkochan/js-yaml':
         optional: true
 
-  '@nx/jest@23.3.3':
-    resolution: {integrity: sha512-4VJYWyp0/cXO/v0GN1eSc44xwu3QN+/gVr6DOdMnQSbZpn3nu1eZG6XN7QUiLqBhrne3ETBkDAgSsgjS3Yj2wA==}
+  '@nx/jest@24.1.0':
+    resolution: {integrity: sha512-7J4T5emjqtvCIcV4YGgAm4xgCh9eNtvDmEliZ/JA450i6JAjFedfIVw/wbRDIgMKyyP5MIiq8dWSH0NjX2myHg==}
     peerDependencies:
       jest: ^29.0.0 || ^30.0.0
       ts-jest: ^29.0.0
+      typescript: ^5.8.0 || ^6.0.0
     peerDependenciesMeta:
       jest:
         optional: true
       ts-jest:
         optional: true
-
-  '@nx/js@23.3.3':
-    resolution: {integrity: sha512-ZntNrVM96SKqxe8xgdbpAjEJpbd7utkFktDHhiB4X4DfP8XH0taKN2Cmwn4vUciz1pFhXuRr5mWUA8QP+tqU8w==}
-    peerDependencies:
-      '@swc/cli': '>=0.6.0 <0.9.0'
-      verdaccio: ^6.0.5
-    peerDependenciesMeta:
-      '@swc/cli':
-        optional: true
-      verdaccio:
+      typescript:
         optional: true
 
   '@nx/js@24.1.0':
@@ -2367,11 +2335,11 @@ packages:
       verdaccio:
         optional: true
 
-  '@nx/nest@23.3.3':
-    resolution: {integrity: sha512-SPAVRhT9l4fnCCYhuK3/diEOnkG4X/BbuyHetPwiZB35CjBzkoWEXM5Il3yRhaf5ygnYs1zGNEzWqCot4E5wLQ==}
+  '@nx/nest@24.1.0':
+    resolution: {integrity: sha512-LM8481s80HSTKuxItCxrZyCVvo7K6D+6Jjjz0M9ygZEKW5neizRmnLmQ+p3S0QiaD5AQpilDy+osY+twG39+/Q==}
     peerDependencies:
-      '@nestjs/common': '>=10.0.0 <12.0.0'
-      '@nestjs/core': '>=10.0.0 <12.0.0'
+      '@nestjs/common': '>=10.0.0 <13.0.0'
+      '@nestjs/core': '>=10.0.0 <13.0.0'
       reflect-metadata: '>=0.1.0 <0.3.0'
       rxjs: ^7.0.0
     peerDependenciesMeta:
@@ -2384,17 +2352,17 @@ packages:
       rxjs:
         optional: true
 
-  '@nx/next@23.3.3':
-    resolution: {integrity: sha512-OkFyMG0Zl/1WpHFI9rc4JkSGAxENpWjBCc91iXmXSXB8vqNQ8clbenO7ijKG9xCWybdtKwe//d/aUwkN8J01eQ==}
+  '@nx/next@24.1.0':
+    resolution: {integrity: sha512-KObWAZ92CBB3oMrBlH92tDjg3ZvSGkFDLEWhYhUFcuQ1Q8ab03QUK+3x2vwWVBx23iW/6SSe0AlXXQoRmsFoFA==}
     peerDependencies:
-      '@nx/webpack': 23.3.3
+      '@nx/webpack': 24.1.0
       next: '>=14.0.0 <17.0.0'
     peerDependenciesMeta:
       '@nx/webpack':
         optional: true
 
-  '@nx/node@23.3.3':
-    resolution: {integrity: sha512-RLv8s01jNyQkweMxaLBldMiDe/1a3DtlY74bYMt11PlUhnMDbLBtM5FYuytRnHiqwYoK0KVmoaNYkfBGGj1DeQ==}
+  '@nx/node@24.1.0':
+    resolution: {integrity: sha512-npuvGfJNZViy+lL0yBlUxqyJ/Yh/NDbyo+YusgvQyRBuoRLD85b+Ks2q8G6oUyFQEFrLImW/LtnxaLcngTmB7g==}
     peerDependencies:
       express: '>=4.0.0 <6.0.0'
       fastify: '>=4.0.0 <6.0.0'
@@ -2407,19 +2375,9 @@ packages:
       koa:
         optional: true
 
-  '@nx/nx-darwin-arm64@23.3.3':
-    resolution: {integrity: sha512-QLEuF5vxurI+V7jpJWzgfwxzQA5Uq313oU97FNydJKjHj9ZU7nkQiHn6OHlIObZ0WQSpdrATZp42ImCLMakN5Q==}
-    cpu: [arm64]
-    os: [darwin]
-
   '@nx/nx-darwin-arm64@24.1.0':
     resolution: {integrity: sha512-JDi/w0zkRN/Tid3A0KskK4wjdQEO5yDaii+V0aiZ95KjJxc81lGjRA/bAoplq7/ibEQW34FgijSHvYTeGtIsqA==}
     cpu: [arm64]
-    os: [darwin]
-
-  '@nx/nx-darwin-x64@23.3.3':
-    resolution: {integrity: sha512-uVzJ5px79aa9NQOjKM5dRV3erDRchHARH7jI7+Si/ldCfRJgiyeUiq2U2qmbLA/OFtuZGlcge3WXE20Rr0xmdA==}
-    cpu: [x64]
     os: [darwin]
 
   '@nx/nx-darwin-x64@24.1.0':
@@ -2427,31 +2385,15 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@nx/nx-freebsd-x64@23.3.3':
-    resolution: {integrity: sha512-cXwCpZ9hATzj9YPq8C+KHh3V7YacoYGsBtXgevKUjnjY1WKNmuXTNlFmaGybB35USJBPL+ZFpZxqq2Bgs2WIig==}
-    cpu: [x64]
-    os: [freebsd]
-
   '@nx/nx-freebsd-x64@24.1.0':
     resolution: {integrity: sha512-0CSJ0fC/cFrJZ4/tdnn/V0nmwtJPdDGGXUDGBltsUFdSyYTjEpkhJ8SRNf3LP3zRCa/ol4/s/hxKXynv/18nhw==}
     cpu: [x64]
     os: [freebsd]
 
-  '@nx/nx-linux-arm-gnueabihf@23.3.3':
-    resolution: {integrity: sha512-pIWdW5AfQrGbe/W9NdNHpNKrB1hod1baFjkd2Wz0DIXNQOk8sIZncMbOyrxoAT5YVv39AL1l3fOjMHX5pC9iUA==}
-    cpu: [arm]
-    os: [linux]
-
   '@nx/nx-linux-arm-gnueabihf@24.1.0':
     resolution: {integrity: sha512-jcVUQHQgc3zsr0iIDz8B3BqdywPsg0uatHi3bIw0QnBmc/HMCXpTVaqwYCJ+8Gxl3hI/PQW3SGYbG8JyNGXlYg==}
     cpu: [arm]
     os: [linux]
-
-  '@nx/nx-linux-arm64-gnu@23.3.3':
-    resolution: {integrity: sha512-wWU4u3yx6ZuxKVF4Wwh+lNGi0hKxwDYuoIRVDwVu2PEZ0oMsRSup2S+xlmBV5mfhyprqGJQnR9cGAb057iGliQ==}
-    cpu: [arm64]
-    os: [linux]
-    libc: [glibc]
 
   '@nx/nx-linux-arm64-gnu@24.1.0':
     resolution: {integrity: sha512-B+2JGcOQMSaFbg0khc6DGheUpk2GLjgORMOO07Pxzg/zykHxpf39LdsR23ms7rI3f+1LCU1sg7mSiXW8E7TIvw==}
@@ -2459,23 +2401,11 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@nx/nx-linux-arm64-musl@23.3.3':
-    resolution: {integrity: sha512-vq9+rTHvsMdR49UW7fJnWORPq7n3x1qGv9usswxraPWHbowxDpcIHYKKkNa1j1NsTdw/Y88JcXCZe5YTxFyN9w==}
-    cpu: [arm64]
-    os: [linux]
-    libc: [musl]
-
   '@nx/nx-linux-arm64-musl@24.1.0':
     resolution: {integrity: sha512-5fiCp/+0Cza6Qw2iY9wtpiVPoKRrWoAg5x/srsdzCmZ/ZSEqipcJxsH+op0CpyjEvRNxB4D5Dc9eXAHHBIXxyQ==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
-
-  '@nx/nx-linux-x64-gnu@23.3.3':
-    resolution: {integrity: sha512-YlQROjNkjZELjUGAanm4yUXRP8SzrF5qwdY/fSOJyfj9BsnSnE1LTBX/XeGBH1zmqZ7JVuhaDutf0sI7aIPAyQ==}
-    cpu: [x64]
-    os: [linux]
-    libc: [glibc]
 
   '@nx/nx-linux-x64-gnu@24.1.0':
     resolution: {integrity: sha512-dQqoaHF6H5yuoTpGqJQWTkExrf8mDFbwHY1cwvEt4n3aGD4yd4piPupfAlAf3j2iSYN/zcnHOvyyRk7z29PbOA==}
@@ -2483,31 +2413,15 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@nx/nx-linux-x64-musl@23.3.3':
-    resolution: {integrity: sha512-BUHts/a2KVwBKDfU+As28hM3/wNWOt06twqnhDzeCDqE/AA6+jdsYhLAEAu2h1dh0gqMKFYmTF8pkB2nNrPtxg==}
-    cpu: [x64]
-    os: [linux]
-    libc: [musl]
-
   '@nx/nx-linux-x64-musl@24.1.0':
     resolution: {integrity: sha512-L3U394OPyyRxyHCovlC18pJZoakIG1dZOkdunVaThkeDyjo3By4eH89AHG/HV0C04zGrW34qYWLP+M69ZQeNWQ==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@nx/nx-win32-arm64-msvc@23.3.3':
-    resolution: {integrity: sha512-IxPYVmIA81Drx7q90TEavaPXoo3Q71JHNlLKZTXAy9GL8TkmE0Vq0u7JUcn1Ubc38OXo2UaGYejk40fs2iCK9A==}
-    cpu: [arm64]
-    os: [win32]
-
   '@nx/nx-win32-arm64-msvc@24.1.0':
     resolution: {integrity: sha512-As4h0dip4eqZzHUSGYE1ekmmZMoG7kYyjA1G3qlT1DHTxrEzWhP4sh0VlRKyjo8AdRhWgZg+Wmr+tnVcHiuRaQ==}
     cpu: [arm64]
-    os: [win32]
-
-  '@nx/nx-win32-x64-msvc@23.3.3':
-    resolution: {integrity: sha512-HDjk1+qw7M1HLb2ZqqChDe7WYZZR8C180O6Qp0z7qs3+gP+NmD9wRqFO57dftuSdhbhuJkhE1lQVmNPsssrirQ==}
-    cpu: [x64]
     os: [win32]
 
   '@nx/nx-win32-x64-msvc@24.1.0':
@@ -2515,23 +2429,17 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@nx/react@23.3.3':
-    resolution: {integrity: sha512-feZXiqdNNyK5vjqRQKuKxsLO1yu95FA3XZm/hd/EG9ZaNodlr4XOySgyEV2yczcQDd9x8SU/6cMvn5Wkf8EAXw==}
+  '@nx/react@24.1.0':
+    resolution: {integrity: sha512-/sehtgccm3S50p9Rjr2ap/ItZs7tfu2i8i1DCHH7T13pbjNgmLwwmxzY6xEdweVf1ptyp66Ff3BbxHNUOThlhA==}
     peerDependencies:
-      '@nx/module-federation': 23.3.3
       babel-plugin-react-compiler: ^1.0.0
-      express: ^4.21.2
-      http-proxy-middleware: ^3.0.7
       react: '>=18.0.0 <20.0.0'
       react-dom: '>=18.0.0 <20.0.0'
+      typescript: ^5.8.0 || ^6.0.0
     peerDependenciesMeta:
-      '@nx/module-federation':
-        optional: true
       babel-plugin-react-compiler:
         optional: true
-      express:
-        optional: true
-      http-proxy-middleware:
+      typescript:
         optional: true
 
   '@nx/storybook@24.1.0':
@@ -2549,34 +2457,41 @@ packages:
       typescript:
         optional: true
 
-  '@nx/vite@23.3.3':
-    resolution: {integrity: sha512-KWTj6VCdVR0SaWy6sYqgqFnLlj4ALP3xiDwvPUFkeG/7QZ7TJgeit6lzZKe6rcOm23WPDZyJW+My1tkr3U3Cug==}
+  '@nx/vite@24.1.0':
+    resolution: {integrity: sha512-2DR9klpLRri6kjprMwCudAiE3DQD+0ZRSkzYHwneQLYEHa4hNrs3f0NEE8uwgokwUUBMPxA4lV5LZCr8+brdsw==}
     peerDependencies:
+      typescript: ^5.8.0 || ^6.0.0
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
+    peerDependenciesMeta:
+      typescript:
+        optional: true
 
-  '@nx/vitest@23.3.3':
-    resolution: {integrity: sha512-CIBE9r8u+kZ/+7HhI+YTYJpR46EjjIT6O3H+AMilV8P552iR9/YxesHQirvfnRgZysiM3m4/2sXjo7FbPbZB7Q==}
+  '@nx/vitest@24.1.0':
+    resolution: {integrity: sha512-mhTCy46xDNuoeaLEN11o2rBwx7o1RYkSoXFpMM2HPd4NBMytLCXReXXJty2APR1U+tPu/XTBQeESn3jZ/Ue9yA==}
     peerDependencies:
-      '@nx/eslint': 23.3.3
+      '@nx/eslint': 24.1.0
+      typescript: ^5.8.0 || ^6.0.0
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
       vitest: ^3.0.0 || ^4.0.0 || ^5.0.0
     peerDependenciesMeta:
       '@nx/eslint':
+        optional: true
+      typescript:
         optional: true
       vite:
         optional: true
       vitest:
         optional: true
 
-  '@nx/web@23.3.3':
-    resolution: {integrity: sha512-0X7B/80IUt0hOmiF7yEbLTInLv8s8rrflXzoomGbKAnOfSP1xIU8YAylVyniRyuycW0jp+Ooy20It7zlvXZyVA==}
+  '@nx/web@24.1.0':
+    resolution: {integrity: sha512-NUXvserxJZ1bWWagR65IpRJrnjcTDNOlvtqQjZyplKWzH/qj+dP4kjHFifQbVlyZ+5mfS8ZYuvPJeCq1MQJD6w==}
     peerDependencies:
-      '@nx/cypress': 23.3.3
-      '@nx/eslint': 23.3.3
-      '@nx/jest': 23.3.3
-      '@nx/playwright': 23.3.3
-      '@nx/vite': 23.3.3
-      '@nx/webpack': 23.3.3
+      '@nx/cypress': 24.1.0
+      '@nx/eslint': 24.1.0
+      '@nx/jest': 24.1.0
+      '@nx/playwright': 24.1.0
+      '@nx/vite': 24.1.0
+      '@nx/webpack': 24.1.0
     peerDependenciesMeta:
       '@nx/cypress':
         optional: true
@@ -2591,8 +2506,8 @@ packages:
       '@nx/webpack':
         optional: true
 
-  '@nx/webpack@23.3.3':
-    resolution: {integrity: sha512-mK/yRLH4Rk3TUy/o2L2TfZEnP3gN7et16aaGqXmIIZnBLr/kmCgd0xHSdoWYUYRMSTCGP1L+2PdlSEv+PhOa+Q==}
+  '@nx/webpack@24.1.0':
+    resolution: {integrity: sha512-LNC9gWFTi85mU0G6Yj5m/souCqxxwAM+nATrkY9vv9aZL+foTOTk7syBhjOL/31t610Sbo5HHT1eBHklneFhrg==}
     peerDependencies:
       webpack: ^5.0.0
       webpack-cli: ^5.0.0 || ^6.0.0 || ^7.0.0
@@ -2604,9 +2519,6 @@ packages:
         optional: true
       webpack-dev-server:
         optional: true
-
-  '@nx/workspace@23.3.3':
-    resolution: {integrity: sha512-HKPjEq8zG5SQ2SoOKNJaI9tvh7ePFNFh0RxdPTLrH39hHYbbsCJ8FjHmZ534SX06/9485IhvaxiDbBiyemjkVA==}
 
   '@nx/workspace@24.1.0':
     resolution: {integrity: sha512-R2pviTuczkhskBPzp1knHTeaThm5knV9hXaAWNnKJ1fYxfemmZfusRSAVX9dIxxk1Y8SHRKV1m72Uc6DNTyIMw==}
@@ -4248,10 +4160,6 @@ packages:
       '@tmcp/auth':
         optional: true
 
-  '@tokenizer/inflate@0.2.7':
-    resolution: {integrity: sha512-MADQgmZT1eKjp06jpI2yozxaU9uVs4GzzgSL+uEq7bVcJ9V1ZXQkeGNql1fsSI0gMy1vhvNTNbUqrx+pZfJVmg==}
-    engines: {node: '>=18'}
-
   '@tokenizer/inflate@0.4.1':
     resolution: {integrity: sha512-2mAv+8pkG6GIZiF1kNg1jAjh27IDxEPKwdGul3snfztFerfPGI1LjDezZp3i7BElXompqEtPmoPx6c2wgtWsOA==}
     engines: {node: '>=18'}
@@ -4478,15 +4386,31 @@ packages:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
+  '@typescript-eslint/project-service@8.73.0':
+    resolution: {integrity: sha512-/pEf8Rc4Mjk+qJnY0uO1+Gadeal8uv50xpuic+srG2vIVatA0XxvWMUeMtFvs6OCHqftiQ7/+qH4aehG5stzIA==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      typescript: '>=4.8.4 <6.1.0'
+
   '@typescript-eslint/project-service@8.74.0':
     resolution: {integrity: sha512-z/mymuE+JlEeSFIv3Mo70EvgG1Zz74Hl0IDfExfXutARAP834bt+MppTD7mVAwmZO0GdxdOAi0jbTam749eH6g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
+  '@typescript-eslint/scope-manager@8.73.0':
+    resolution: {integrity: sha512-/TjD738Iq2rzj5z0ixVOi+TsvgjAzZPLPaH1yWdDBytR/HTR5gMpyYWZeCe5WTQZLwk3ho8AV7U3muoQCRtXBQ==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
   '@typescript-eslint/scope-manager@8.74.0':
     resolution: {integrity: sha512-kpOdpu4CpWN5U38ox3f727DwWRBtUAVhyUJtqTBYe5gf2wYoxac7PgKP14txrxN7ICVtcjlLdzjqfRgpSnDKvQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@typescript-eslint/tsconfig-utils@8.73.0':
+    resolution: {integrity: sha512-lmtCFOfYaJfpqZywGuXi4FpNtE+NQ+YLe3T0K9rtEDcW8ZuGWvfI++pj8r05sYMI8vWT2CYK4rWyedmD6Rp4og==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      typescript: '>=4.8.4 <6.1.0'
 
   '@typescript-eslint/tsconfig-utils@8.74.0':
     resolution: {integrity: sha512-p07wAuaS6BjCYgOSXKJi4YhvTnAf7fiG37e9THcpnYaQEt2QiTTYZWKwUFNgeRiywiMudazhzgddAirZ0GgHtQ==}
@@ -4501,9 +4425,23 @@ packages:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
+  '@typescript-eslint/types@8.73.0':
+    resolution: {integrity: sha512-O/1ytYzflF16QDKXx4/qOXg1IuZp+n7hr9t+S0nv7N/2Tl8rJiNCshztV1gcSUvHbPtoX3+zmNbtSAyVbzxVfw==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
   '@typescript-eslint/types@8.74.0':
     resolution: {integrity: sha512-MpnMrJCVNpP1iVL8NiHkQZgQqIMBH5ewDGUPBh1pqQXwFtMFjsl1M03QcYPXmv6stCKEiF0PN7CGbU1ZbXFzEA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@typescript-eslint/typescript-estree@8.73.0':
+    resolution: {integrity: sha512-InjlBkSdWceIwIBWSwS3ENUp+i0O02PGX3Zv2wnihWJC1WDVGvG7mTHuf8b57uAaITj94d6tRPDH+sUEtXdRQQ==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      '@typescript/native': npm:typescript@>=7.1.0-dev.20261009.1 || >=7.1.0-beta <7.1.0-dev
+      typescript: '>=4.8.4 <6.1.0'
+    peerDependenciesMeta:
+      '@typescript/native':
+        optional: true
 
   '@typescript-eslint/typescript-estree@8.74.0':
     resolution: {integrity: sha512-wL348k6l92DNG+kPP5rVpKwNBoz7a3xRZy3TPKc1uymQttd7u7gcMv3eENmcuh4CjC4mO3FTM0DYstFXMyDLuw==}
@@ -4515,12 +4453,23 @@ packages:
       '@typescript/native':
         optional: true
 
+  '@typescript-eslint/utils@8.73.0':
+    resolution: {integrity: sha512-j2SVJJvVkXdUL0WcEzo4vEH1mO1vIi8KlVukcYA2MgMZvYN2LlZR4PmsW+GTSxSW24j6Q/EP7+MOifLtg5hmsA==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+      typescript: '>=4.8.4 <6.1.0'
+
   '@typescript-eslint/utils@8.74.0':
     resolution: {integrity: sha512-IpWXPxXXomzxyTcvjhZJexgdvtTR1TooLAPpuxzaGqQ8BHll1lf4Ysp/BTE/l0U5TJ+x1j7B4bEM8pLRrvY+XA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
+
+  '@typescript-eslint/visitor-keys@8.73.0':
+    resolution: {integrity: sha512-k4lsFVpRZICbltkIEEH4hZRkwXkqDF1GHBpClKQOHQY+RkoZAAuyc1ci3I6p+CB6v3U4jaHIUshc4RzzQXZWLg==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@typescript-eslint/visitor-keys@8.74.0':
     resolution: {integrity: sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==}
@@ -4860,6 +4809,10 @@ packages:
 
   accepts@1.3.8:
     resolution: {integrity: sha512-PYAthTa2m2VKxuvSD3DPC/Gy+U+sOA1LAuT8mkmRuvw+NACSaeXEQ+NHcVF7rONl6qcaxV3Uuemwawk+7+SJLw==}
+    engines: {node: '>= 0.6'}
+
+  accepts@2.0.0:
+    resolution: {integrity: sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng==}
     engines: {node: '>= 0.6'}
 
   acorn-jsx@5.3.2:
@@ -5296,13 +5249,13 @@ packages:
   bn.js@5.2.5:
     resolution: {integrity: sha512-Vq886eXykuP5E6HcKSSStP3bJgrE6In5WKxVUvJ8XGpWWYs2xZHWqUwzCtGgEtBcxyd57KBFDPFoUfNzdaHCNg==}
 
-  body-parser@1.20.4:
-    resolution: {integrity: sha512-ZTgYYLMOXY9qKU/57FAo8F+HA2dGX7bqGc71txDRC1rS4frdFI5R7NhluHxH6M0YItAP0sHB4uqAOcYKxO6uGA==}
-    engines: {node: '>= 0.8', npm: 1.2.8000 || >= 1.4.16}
-
   body-parser@1.20.9:
     resolution: {integrity: sha512-FISIQxV5u91Y9gvuFq3q/tA/qTqLJn3AhRcEvyozyhJTh5OBFFtv827AdHU7Rbyct4r+Ba1/99oFa1Y3yuFsdw==}
     engines: {node: '>= 0.8', npm: 1.2.8000 || >= 1.4.16}
+
+  body-parser@2.4.0:
+    resolution: {integrity: sha512-Ifk1KcLrxaGt1occQagQNFNNOqRt1LFuehEnHHzB8Z6cRgIxRU1TBaiIsUiCdA+gy5PL7Y1IX31DNKkRmxtXjQ==}
+    engines: {node: '>=18'}
 
   bonjour-service@1.4.4:
     resolution: {integrity: sha512-jCZcVv7eoc4QesRscwEZtSROBen+6LpKAmBIsQYQrsAeVHLyMXWX/t6eIV5KiRZYNUBl8eVqImEEMQ8L5+c/Kw==}
@@ -5377,10 +5330,6 @@ packages:
 
   builtin-status-codes@3.0.0:
     resolution: {integrity: sha512-HpGFw18DgFWlncDfjTa2rcQ4W88O1mC8e8yZ2AvQY5KDaktSTwo+KRf6nHK6FRI5FyRyb/5T6+TSxfP7QyGsmQ==}
-
-  bundle-name@4.1.0:
-    resolution: {integrity: sha512-tjwM5exMg6BGRI+kNmTntNsvdZS1X8BFYS6tnJ2hdH0kVxM6/eVZ2xy+FqStSWvYmtfFMDLIxurorHwDKfDz5Q==}
-    engines: {node: '>=18'}
 
   bundle-name@4.1.1:
     resolution: {integrity: sha512-DdH81/zPLVS11EUgWq3tEu/xn+EzljlMYooDNdzWEnFha3R3NBMpMV1UqYIpjYHV/SgpFKMIX1Oh7o06SjM/oA==}
@@ -5659,10 +5608,6 @@ packages:
   concat-map@0.0.1:
     resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
 
-  concat-stream@2.0.0:
-    resolution: {integrity: sha512-MWufYdFw53ccGjCA+Ol7XJYpAlW6/prSMzuPOTRnJGcGzuhLn4Scrz7qf6o8bROZ514ltazcIFJZevcfbo0x7A==}
-    engines: {'0': node >= 6.0}
-
   confbox@0.1.8:
     resolution: {integrity: sha512-RMtmw0iFkeR4YV+fUOSucriAQNb9g8zFR52MWCtl+cCZOFRNL6zeB395vPzFhEjjn4fMxXudmELnl/KF/WrK6w==}
 
@@ -5676,9 +5621,6 @@ packages:
     resolution: {integrity: sha512-U73+6lQFmfiNPrYbXqr6kZ1i1wiRqXnp2nhMsINseWXO8lDau0LGEffJ8kQi4EjLZympVgRdvqjAgiZ1tgzDDA==}
     engines: {node: '>=0.8'}
 
-  consola@2.15.3:
-    resolution: {integrity: sha512-9vAdYbHj6x2fLKC4+oPH0kFzY/orMZyG2Aj+kNylHxKGJ/Ed4dpNyAQYwJOdqO4zdM7XpVHmyejQDcQHrnuXbw==}
-
   console-browserify@1.2.0:
     resolution: {integrity: sha512-ZMkYO/LkF17QvCPqM0gxw8yUzigAOZOSWSHg91FH6orS7vcEj5dVZTidN2fQ14yBSdg97RqhSNwLUXInd52OTA==}
 
@@ -5689,6 +5631,10 @@ packages:
     resolution: {integrity: sha512-FveZTNuGw04cxlAiWbzi6zTAL/lhehaWbTtgluJh4/E95DqMwTmha3KZN1aAWA8cFIhHzMZUvLevkw5Rqk+tSQ==}
     engines: {node: '>= 0.6'}
 
+  content-disposition@1.1.0:
+    resolution: {integrity: sha512-5jRCH9Z/+DRP7rkvY83B+yGIGX96OYdJmzngqnw2SBSxqCFPd0w2km3s5iawpGX8krnwSGmF0FW5Nhr0Hfai3g==}
+    engines: {node: '>=18'}
+
   content-disposition@2.0.1:
     resolution: {integrity: sha512-e+H0ZXHSWYrENhQzw1LPuP4oF5MzVKmDU6d3hxlvaPEYLLg62MxtQNPRx4SYSuYJSBUgnQIG4HIN2tEtNv7Dog==}
     engines: {node: '>=18'}
@@ -5696,6 +5642,10 @@ packages:
   content-type@1.0.5:
     resolution: {integrity: sha512-nTjqfcBFEipKdXCv4YDQWCfmcLZKm81ldF0pAopTvyrFGVbcR6P/VAAd5G7N+0tTr8QqiU0tFadD6FK4NtJwOA==}
     engines: {node: '>= 0.6'}
+
+  content-type@2.1.0:
+    resolution: {integrity: sha512-mj7UPXE0jaqaOsukNZRUEfEi2AcL7C/vwmwcHV0O97eO1E1pxBZuyjlZrx5seTaNBg1U6+o35wpa35Qfcc+7ag==}
+    engines: {node: '>=18'}
 
   convert-hrtime@5.0.0:
     resolution: {integrity: sha512-lOETlkIeYSJWcbbcvjRKGxVMXJR+8+OQb/mTPbA4ObPMytYIsUbuOE0Jzy60hjARYszq1id0j8KgVhC+WGZVTg==}
@@ -5709,6 +5659,10 @@ packages:
 
   cookie-signature@1.0.7:
     resolution: {integrity: sha512-NXdYc3dLr47pBkpUCHtKSwIOQXLVn8dZEuywboCOJY/osA0wFSLlSawr3KN8qXJEyX66FcONTH8EIlVuK0yyFA==}
+
+  cookie-signature@1.2.2:
+    resolution: {integrity: sha512-D76uU73ulSXrD1UXF4KE2TMxVVwhsnCgfAyTg9k8P6KGZjlXKrOLe4dJQKI3Bxi5wjesZoFXJWElNWBjPZMbhg==}
+    engines: {node: '>=6.6.0'}
 
   cookie@0.7.2:
     resolution: {integrity: sha512-yki5XnKuf750l50uGTllt6kKILY4nQ1eNIQatoXEByZ5dWgnKqbnqmTrBE5B4N7lrMJKQ2ytWMiTO2o0v6Ew/w==}
@@ -5736,8 +5690,8 @@ packages:
   core-util-is@1.0.3:
     resolution: {integrity: sha512-ZQBvi1DcpJ4GDqanjucZ2Hj3wEO5pZDS89BWbkcrvdxksJorwUDDZamX9ldFkp9aw2lmBDLgkObEA4DWNJ9FYQ==}
 
-  cors@2.8.5:
-    resolution: {integrity: sha512-KIHbLJqu73RGr/hnbrO9uBeixNGuvSQjul/jdFvS/KFSIH1hWVd1ng7zOHx+YrEfInLG7q4n6GHQ9cDtxv/P6g==}
+  cors@2.8.6:
+    resolution: {integrity: sha512-tJtZBBHA6vjIAaF6EnIaq6laBBP9aq/Y3ouVJjEfoHbRBcHBAHYcMh/w8LDrk2PvIMMq8gmopa5D4V8RmbrxGw==}
     engines: {node: '>= 0.10'}
 
   corser@2.0.1:
@@ -6006,16 +5960,8 @@ packages:
     resolution: {integrity: sha512-3sUqbMEc77XqpdNO7FRyRog+eW3ph+GYCbj+rK+uYyRMuwsVy0rMiVtPn+QJlKFvWP/1PYpapqYn0Me2knFn+A==}
     engines: {node: '>=0.10.0'}
 
-  default-browser-id@5.0.0:
-    resolution: {integrity: sha512-A6p/pu/6fyBcA1TRz/GqWYPViplrftcW2gZC9q79ngNCKAeR/X3gcEdXQHl4KNXV+3wgIJ1CPkJQ3IHM6lcsyA==}
-    engines: {node: '>=18'}
-
   default-browser-id@5.0.1:
     resolution: {integrity: sha512-x1VCxdX4t+8wVfd1so/9w+vQ4vx7lKd2Qp5tDRutErwmR85OgmfX7RlLRMWafRMY7hbEiXIbudNrjOAPa/hL8Q==}
-    engines: {node: '>=18'}
-
-  default-browser@5.2.1:
-    resolution: {integrity: sha512-WY/3TUME0x3KPYdRRxEJJvXRHV4PyPoUsxtZa78lwItwRQRHhd2U9xOscaT/YTf8uCXIAjeJOFBVEh/7FtD8Xg==}
     engines: {node: '>=18'}
 
   default-browser@5.5.1:
@@ -6568,13 +6514,13 @@ packages:
     resolution: {integrity: sha512-0LNuMvs8/5mRYhnCR4k+lGV7fqPMs6Bnksda4S3zsCUmdxBpAn4zU4NNzXdq1pMKe/H4W5t/zVIDSJ/H3e0vDA==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
 
-  express@4.22.1:
-    resolution: {integrity: sha512-F2X8g9P1X7uCPZMA3MVf9wcTqlyNp7IhH5qPCI0izhaOIYXaW9L535tGA3qmjRzpH+bZczqq7hVKxTR4NWnu+g==}
-    engines: {node: '>= 0.10.0'}
-
   express@4.22.3:
     resolution: {integrity: sha512-Bdcs4+3qlpVlx2NRn6fgX2Ue2/gGRaPeawebgclM0ERSCqDpA+owF1fdPwjJUTAJWMTuAaxjDf+hzb0/4eKvvw==}
     engines: {node: '>= 0.10.0'}
+
+  express@5.2.1:
+    resolution: {integrity: sha512-hIS4idWWai69NezIdRt2xFVofaF4j+6INOpJlVOLDO8zXGpUVEVzIYk12UUi2JzjEzWL3IOAxcTubgz9Po0yXw==}
+    engines: {node: '>= 18'}
 
   exsolve@1.2.0:
     resolution: {integrity: sha512-h1pQPR9XoeSMdntRNCjyTznaume4UpfXrULBnlkZ2CUM/G5eSa+pBByGldO5uR8dxbPC+OuJXsPPNf+JZ81ADg==}
@@ -6665,10 +6611,6 @@ packages:
   file-system-cache@2.3.0:
     resolution: {integrity: sha512-l4DMNdsIPsVnKrgEXbJwDJsA5mB8rGwHYERMgqQx/xAUtChPJMre1bXBzDEqqVbWv9AIbFezXMxeEkZDSrXUOQ==}
 
-  file-type@20.4.1:
-    resolution: {integrity: sha512-hw9gNZXUfZ02Jo0uafWLaFVPter5/k2rfcrjFJJHX/77xtSDOfJuEFb6oKlFV86FLP1SuyHMW1PSk0U9M5tKkQ==}
-    engines: {node: '>=18'}
-
   file-type@21.3.4:
     resolution: {integrity: sha512-Ievi/yy8DS3ygGvT47PjSfdFoX+2isQueoYP1cntFW1JLYAuS4GD7NUPGg4zv2iZfV52uDyk5w5Z0TdpRS6Q1g==}
     engines: {node: '>=20'}
@@ -6692,6 +6634,10 @@ packages:
   finalhandler@1.3.2:
     resolution: {integrity: sha512-aA4RyPcd3badbdABGDuTXCMTtOneUCAYH/gxoYRTZlIJdF0YPWuGqiAsIrhNnnqdXGswYk6dGujem4w80UJFhg==}
     engines: {node: '>= 0.8'}
+
+  finalhandler@2.1.1:
+    resolution: {integrity: sha512-S8KoZgRZN+a5rNwqTxlZZePjT/4cnm0ROV70LedRHZ0p8u9fRID0hJUZQpkKLzro8LfmC8sx23bY6tVNxv8pQA==}
+    engines: {node: '>= 18.0.0'}
 
   find-cache-dir@3.3.2:
     resolution: {integrity: sha512-wXZV5emFEjrridIgED11OoUKLxiYjAcqot/NJdAkOhlJ+vGzwhOAfcG5OX1jP+S0PcjEn8bdMJv+g2jwQ3Onig==}
@@ -6784,6 +6730,10 @@ packages:
   fresh@0.5.2:
     resolution: {integrity: sha512-zJ2mQYM18rEFOudeV4GShTGIQ7RbzA7ozbU9I/XBpm7kqgMywgmylMwXHxZJmkVoYkna9d2pVXVXPdYTP9ej8Q==}
     engines: {node: '>= 0.6'}
+
+  fresh@2.0.0:
+    resolution: {integrity: sha512-Rx/WycZ60HOaqLKAi6cHRKKI7zxWbJ31MhntmtwMoaTeF7XFH9hhBp8vITaMidfljRQ6eYWCKkaTK+ykVJHP2A==}
+    engines: {node: '>= 0.8'}
 
   fs-constants@1.0.0:
     resolution: {integrity: sha512-y6OAwoSIf7FyjMIv94u+b5rdheZEjzR63GTyZJm5qh4Bi+2YgwLCcI/fPFZkL5PSixOt6ZNKm+w+Hfp/Bciwow==}
@@ -7086,10 +7036,6 @@ packages:
       '@types/express':
         optional: true
 
-  http-proxy-middleware@3.0.11:
-    resolution: {integrity: sha512-juBSCfRpbRp+Ql4DbukzTx+beBdB8nQvVej1AhvznEIMTjX/O+ReCpyb1AJtob8NCHxD5KDBkLKS2QXl2vo11A==}
-    engines: {node: ^14.18.0 || ^16.10.0 || >=18.0.0}
-
   http-proxy@1.18.1:
     resolution: {integrity: sha512-7mz/721AbnJwIVbnaSv1Cz3Am0ZLT/UBwkC92VlxhXv/k/BBQfM2fXElQNC27BVGr0uwUpplYPQM9LnaBMR5NQ==}
     engines: {node: '>=8.0.0'}
@@ -7142,6 +7088,10 @@ packages:
     resolution: {integrity: sha512-4fCk79wshMdzMp2rH06qWrJE4iolqLhCUH+OiuIgU++RB0+94NlDL81atO7GX55uUKueo0txHNtvEyI6D7WdMw==}
     engines: {node: '>=0.10.0'}
 
+  iconv-lite@0.7.3:
+    resolution: {integrity: sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==}
+    engines: {node: '>=0.10.0'}
+
   icss-utils@5.1.0:
     resolution: {integrity: sha512-soFhflCVWLfRNOPU3iv5Z9VUdT44xFRbzjLsEzSr5AQmgqPMTHdU3PMT1Cf1ssx8fLNJDA1juftYl+PUcv3MqA==}
     engines: {node: ^10 || ^12 || >= 14}
@@ -7165,10 +7115,6 @@ packages:
 
   ignore@7.0.17:
     resolution: {integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==}
-    engines: {node: '>= 4'}
-
-  ignore@7.0.6:
-    resolution: {integrity: sha512-BAg6QkE8W+TuQLrrw0Ugr7HegXduRuuj8/ti2kSOc+jz1dmx8/WNcjr6XGnq5YpDWxFwwaavqD0+jIUOKelTsw==}
     engines: {node: '>= 4'}
 
   image-size@0.5.4:
@@ -7370,12 +7316,11 @@ packages:
     resolution: {integrity: sha512-h5PpgXkWitc38BBMYawTYMWJHFZJVnBquFE57xFpjB8pJFiF6gZ+bU+WyI/yqXiFR5mdLsgYNaPe8uao6Uv9Og==}
     engines: {node: '>=0.10.0'}
 
-  is-plain-object@5.0.0:
-    resolution: {integrity: sha512-VRSzKkbMm5jMDoKLbltAkFQ5Qr7VDiTFGXxYFXXowVj387GeGNOCsOH6Msy00SGZ3Fp84b1Naa1psqgcCIEP5Q==}
-    engines: {node: '>=0.10.0'}
-
   is-potential-custom-element-name@1.0.1:
     resolution: {integrity: sha512-bCYeRA2rVibKZd+s2625gGnGF/t7DSqDs4dP7CrLA1m7jKWz6pps0LpYLJN8Q64HtmPKJ1hrN3nzPNKFEKOUiQ==}
+
+  is-promise@4.0.0:
+    resolution: {integrity: sha512-hvpoI6korhJMnej285dSg6nu1+e6uxs7zG3BYAm5byqDsgJNWwxzM6z6iZiAgQR4TJ30JmBTOwqZUw3WlyH3AQ==}
 
   is-regex@1.2.1:
     resolution: {integrity: sha512-MjYsKHO5O7mCsmRGxWcLWheFqN9DJ/2TmngvjKXihe6efViPqc274+Fx/4fYj/r03+ESvBdTXK0V6tA3rgez1g==}
@@ -7437,10 +7382,6 @@ packages:
 
   is-what@3.14.1:
     resolution: {integrity: sha512-sNxgpk9793nzSs7bA6JQJGeIuRBQhAaNGG77kzYQgMkrID+lS6SlK07K5LaptscDlSaIgH+GPFzf+d75FVxozA==}
-
-  is-wsl@3.1.0:
-    resolution: {integrity: sha512-UcVfVfaK4Sc4m7X3dUSoHoozQGBEFeDC+zVo06t98xe8CzHSZZBekNXH+tu0NalHolcJ/QAGqS46Hef7QXBIMw==}
-    engines: {node: '>=16'}
 
   is-wsl@3.1.1:
     resolution: {integrity: sha512-e6rvdUCiQCAuumZslxRJWR/Doq4VpPR82kqclvcS0efgt430SlGIk05vdCN58+VrzgtIcfNODjozVielycD4Sw==}
@@ -8048,6 +7989,10 @@ packages:
     resolution: {integrity: sha512-ME4Fb83LgEgwNw96RKNvKV4VTLuXfoKudAmm2lP8Kk87KaMK0/Xrx/aAkMWmT8mDb+3MlFDspfbCs7adjRxA2g==}
     engines: {node: '>=20.0.0'}
 
+  load-esm@1.0.3:
+    resolution: {integrity: sha512-v5xlu8eHD1+6r8EHTg6hfmO97LN8ugKtiXcy5e6oN72iD2r6u0RPfLl6fxM+7Wnh2ZRq15o0russMst44WauPA==}
+    engines: {node: '>=13.2.0'}
+
   loader-utils@2.0.4:
     resolution: {integrity: sha512-xXqpXoINfFhgua9xiqD8fPFHgkoq1mmmpE92WlDbm9rNRd/EbRb+Gqf908T2DMfuHjjJlksiK2RbHVOdD/MqSw==}
     engines: {node: '>=8.9.0'}
@@ -8177,6 +8122,10 @@ packages:
     resolution: {integrity: sha512-dq+qelQ9akHpcOl/gUVRTxVIOkAJ1wR3QAvb4RsVjS8oVoFjDGTc679wJYmUmknUF5HwMLOgb5O+a3KxfWapPQ==}
     engines: {node: '>= 0.6'}
 
+  media-typer@1.1.1:
+    resolution: {integrity: sha512-yz3xRaG20c6/BOzvYoDaGtPmGscs7YivItZEEqe6GbwNfHuxu9YNmvnEkMzKldAGY4/80pRcQRZSEnhquk9XuQ==}
+    engines: {node: '>= 0.8'}
+
   memfs@3.5.3:
     resolution: {integrity: sha512-UERzLsxzllchadvbPs5aolHh65ISpKpM+ccLbOJ8/vvpBKmAWf+la7dXFy7Mr0ySHbdHrFv5kGFCUHHe6GFEmw==}
     engines: {node: '>= 4.0.0'}
@@ -8194,6 +8143,10 @@ packages:
 
   merge-descriptors@1.0.3:
     resolution: {integrity: sha512-gaNvAS7TZ897/rVaZ0nMtAyxNyi/pdbjbAwUpFQpN70GqnVfOiXpeUUMKRBmzXaSQ8DdTX4/0ms62r2K+hE6mQ==}
+
+  merge-descriptors@2.0.0:
+    resolution: {integrity: sha512-Snk314V5ayFLhp3fkUREub6WtjBfPdCPY1Ln8/8munuLuiYhsABgBVWsozAG+MWMbVEvcdcpbi9R7ww22l9Q3g==}
+    engines: {node: '>=18'}
 
   merge-stream@2.0.0:
     resolution: {integrity: sha512-abv/qOcuPfk3URPfDzmZU1LKmuw8kT+0nIHvKrKgFrwifol/doWcdA4ZqsWQ8ENrFKkd67Mfpo/LovbIUsbt3w==}
@@ -8255,8 +8208,8 @@ packages:
     resolution: {integrity: sha512-I9jwMn07Sy/IwOj3zVkVik2JTvgpaykDZEigL6Rx6N9LbMywwUSMtxET+7lVoDLLd3O3IXwJwvuuns8UB/HeAg==}
     engines: {node: '>=4'}
 
-  mini-css-extract-plugin@2.4.7:
-    resolution: {integrity: sha512-euWmddf0sk9Nv1O0gfeeUAvAkoSlWncNLF77C0TP2+WoPvy8mAHKOzMajcCz2dzvyt3CNgxb1obIEVFIRxaipg==}
+  mini-css-extract-plugin@2.10.2:
+    resolution: {integrity: sha512-AOSS0IdEB95ayVkxn5oGzNQwqAi2J0Jb/kKm43t7H73s8+f5873g0yuj0PNvK4dO75mu5DHg4nlgp4k6Kga8eg==}
     engines: {node: '>= 12.13.0'}
     peerDependencies:
       webpack: ^5.0.0
@@ -8269,10 +8222,6 @@ packages:
 
   minimatch@10.2.3:
     resolution: {integrity: sha512-Rwi3pnapEqirPSbWbrZaa6N3nmqq4Xer/2XooiOKyV3q12ML06f7MOuc5DVH8ONZIFhwIYQ3yzPH4nt7iWHaTg==}
-    engines: {node: 18 || 20 || >=22}
-
-  minimatch@10.2.5:
-    resolution: {integrity: sha512-MULkVLfKGYDFYejP07QOurDLLQpcjk7Fw+7jXS2R2czRQzR56yHRveU5NDJEOviH+hETZKSkIk5c+T23GjFUMg==}
     engines: {node: 18 || 20 || >=22}
 
   minimatch@10.2.6:
@@ -8356,10 +8305,6 @@ packages:
     resolution: {integrity: sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==}
     engines: {node: '>=16 || 14 >=14.17'}
 
-  mkdirp@0.5.6:
-    resolution: {integrity: sha512-FP+p8RB8OWpF3YZBCrP5gtADmtXApB5AMLn+vdyA+PyxCjrCs00mjyUozssO33cwDeT3wNGdLxJ5M//YqtHAJw==}
-    hasBin: true
-
   mlly@1.8.2:
     resolution: {integrity: sha512-d+ObxMQFmbt10sretNDytwt85VrbkhhUA/JBGm1MPaWJ65Cl4wOgLaB1NYvJSZ0Ef03MMEU/0xpPMXUIQ29UfA==}
 
@@ -8379,8 +8324,8 @@ packages:
   muggle-string@0.4.1:
     resolution: {integrity: sha512-VNTrAak/KhO2i8dqqnqnAHOa3cYBwXEZe9h+D5h/1ZqFSTEFHdM65lR7RoIqq3tBBYavsOXV84NoHXZ0AkPyqQ==}
 
-  multer@2.0.2:
-    resolution: {integrity: sha512-u7f2xaZ/UG8oLXHvtF/oWTRvT44p9ecwBBqTwgJVq0+4BW1g8OW01TyMEGWBHbyMOYVHXslaut7qEQ1meATXgw==}
+  multer@2.5.0:
+    resolution: {integrity: sha512-BsqOzYGVq49JcW2IzoSAxeKYRevb+dGGPPWleOR8Lrlk4igwxu1/9pwSXlByhCb7MVZDrNJFC0IBP5/O5nLYRw==}
     engines: {node: '>= 10.16.0'}
 
   multicast-dns@7.2.5:
@@ -8426,6 +8371,10 @@ packages:
   negotiator@0.6.4:
     resolution: {integrity: sha512-myRT3DiWPHqho5PrJaIRyaMv2kgYf0mUVgBNOYMuCH5Ki1yEiQaf/ZJuQ62nvpc44wL5WDbTX7yGJi1Neevw8w==}
     engines: {node: '>= 0.6'}
+
+  negotiator@1.1.0:
+    resolution: {integrity: sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg==}
+    engines: {node: '>=18'}
 
   neo-async@2.6.2:
     resolution: {integrity: sha512-Yd3UES5mWCSqR+qNT93S3UoYUkqAZ9lLg8a7g9rimsWmYGK8cVToA4/sF3RrshdyV3sAGMXVUmpMYOw+dLpOuw==}
@@ -8508,18 +8457,6 @@ packages:
 
   nwsapi@2.2.28:
     resolution: {integrity: sha512-IlVB7OS7qrOsVYlpnFIkETjMwT9jwvmocJmmM+GZU/PAB3uGi9Ezd7vcWhWBUnSc0ya4ppmQITOyP1ez9gg8cg==}
-
-  nx@23.3.3:
-    resolution: {integrity: sha512-7w26kRjqdd2b5deMGoR5Y06m63pzVAKjh5ITW4uRC7AXZORwiowU7Yf8S0Ao93iNjX3q7wtZCBSJuVh1uX8nqQ==}
-    hasBin: true
-    peerDependencies:
-      '@swc-node/register': ^1.11.1
-      '@swc/core': ^1.15.8
-    peerDependenciesMeta:
-      '@swc-node/register':
-        optional: true
-      '@swc/core':
-        optional: true
 
   nx@24.1.0:
     resolution: {integrity: sha512-Ny7DJFI2yJhk86qcPoxqfRimD8FmBcrv6mCLTMPEV0yLfm2+bJazmldHaxKZWNMQmxsJG3bam0ByIHLpNM8OiA==}
@@ -8607,10 +8544,6 @@ packages:
 
   onetime@7.0.0:
     resolution: {integrity: sha512-VXJjc87FScF88uafS3JllDgvAm+c/Slfz06lorj2uAY34rlUu0Nt+v8wreiImcrgAjjIHp1rXpTDlLOGw29WwQ==}
-    engines: {node: '>=18'}
-
-  open@10.1.0:
-    resolution: {integrity: sha512-mnkeQ1qP5Ue2wd+aivTD3NHd/lZ96Lu0jgf0pwktLPtx6cTZiH7tyeGRRHs0zX0rbrahXPnXlUnbeXyaBBuIaw==}
     engines: {node: '>=18'}
 
   open@10.2.0:
@@ -8765,8 +8698,8 @@ packages:
   path-to-regexp@0.1.13:
     resolution: {integrity: sha512-A/AGNMFN3c8bOlvV9RreMdrv7jsmF9XIfDeCd87+I8RNg6s78BhJxMu69NEMHBSJFxKidViTEdruRwEk/WIKqA==}
 
-  path-to-regexp@3.3.0:
-    resolution: {integrity: sha512-qyCH421YQPS2WFDxDjftfc1ZR5WKQzVzqsp4n9M2kQhVOo/ByahFoUNJfl58kOcEGfQ//7weFTDhm+ss8Ecxgw==}
+  path-to-regexp@8.4.2:
+    resolution: {integrity: sha512-qRcuIdP69NPm4qbACK+aDogI5CBDMi1jKe0ry5rSQJz8JVLsC7jV8XpiJjGRLLol3N+R5ihGYcrPLTno6pAdBA==}
 
   path-type@4.0.0:
     resolution: {integrity: sha512-gDKb8aZMDeD/tZWs9P6+q0J9Mwkdl6xMV8TjnGP3qJVJ06bdMgkbBlLU8IdfOsIsFz2BW1rNVT3XuNEl8zPAvw==}
@@ -9263,10 +9196,6 @@ packages:
     resolution: {integrity: sha512-BbubeCEyTuQjVMakvJQ/Sxbc93F2pwmbsxONT/ZRrwU7Ua38d8unYTwXpTVLAKJ4BDuH9IGztCjQcd/N/39Dvg==}
     engines: {node: '>=16.0.0'}
 
-  qs@6.14.3:
-    resolution: {integrity: sha512-rQNAwFzg3KZjjfANpCQOAoZwHQvcpWuabal4khEuSStXNnVh6iLM+yscBqdSZuj+dRNl99Cgq5OuVyDBJZWq6Q==}
-    engines: {node: '>=0.6'}
-
   qs@6.16.2:
     resolution: {integrity: sha512-VYdnB5S7/0IeXzBacUtwNAaM6d7Y/PgYnNC7bJCI6meqA/OgnsQbZMtVW8Dt2D1PHgbHGtYmhSoEIgvt7xZ2ZA==}
     engines: {node: '>=0.6'}
@@ -9312,6 +9241,10 @@ packages:
   raw-body@2.5.3:
     resolution: {integrity: sha512-s4VSOf6yN0rvbRZGxs8Om5CWj6seneMwK3oDb4lWDH0UPhWcxwOWw5+qk24bxq87szX1ydrwylIOp2uG1ojUpA==}
     engines: {node: '>= 0.8'}
+
+  raw-body@3.0.2:
+    resolution: {integrity: sha512-K5zQjDllxWkf7Z5xJdV0/B0WTNqx6vxG70zJE4N0kBs4LovmEYWJzQGxC9bS9RAKu3bgM40lrd5zoLJ12MQ5BA==}
+    engines: {node: '>= 0.10'}
 
   react-docgen-typescript@2.4.0:
     resolution: {integrity: sha512-ZtAp5XTO5HRzQctjPU0ybY0RRCQO19X/8fxn3w7y2VVTUbGHDKULPTL4ky3vB05euSgG5NpALhEhDPvQ56wvXg==}
@@ -9414,9 +9347,6 @@ packages:
   redent@3.0.0:
     resolution: {integrity: sha512-6tDA8g98We0zd0GvVeMT9arEOnTw9qM03L9cJXaCjrip1OO764RDBLBfrB4cwzNGDj5OA5ioymC9GkizgWJDUg==}
     engines: {node: '>=8'}
-
-  reflect-metadata@0.1.14:
-    resolution: {integrity: sha512-ZhYeb6nRaXCfhnndflDK8qI6ZQ/YcWZCISRAWICW9XYqMUwjZM9Z0DveWX/ABN01oxSHwVxKQmxeYZSsm0jh5A==}
 
   reflect-metadata@0.2.2:
     resolution: {integrity: sha512-urBwgfrvVP/eAyXx4hluJivBKzuEbSQs9rKWCrCkbSxNv8mxPcUZKeuoF3Uy4mJl3Lwprp6yy5/39VWigZ4K6Q==}
@@ -9549,15 +9479,15 @@ packages:
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
     hasBin: true
 
+  router@2.3.0:
+    resolution: {integrity: sha512-bpowRfGjEPe8t9R6fJIzhwmyCGAXwKvxBUsgJm+bJukwdcWmUXbMo7p22w7aYmQBPQTUMNqMV39YX0kMou3z8w==}
+    engines: {node: '>= 18'}
+
   rrweb-cssom@0.6.0:
     resolution: {integrity: sha512-APM0Gt1KoXBz0iIkkdB/kfvGOwC4UuJFeG/c+yV7wSc7q96cG/kJ0HiYCnzivD9SB53cLV1MlHFNfOuPaadYSw==}
 
   rrweb-cssom@0.8.0:
     resolution: {integrity: sha512-guoltQEx+9aMf2gDZ0s62EcV8lsXR+0w8915TC3ITdn2YueuNjdAYh/levpU9nFaoChh9RUS5ZdQMrKfVEN9tw==}
-
-  run-applescript@7.0.0:
-    resolution: {integrity: sha512-9by4Ij99JUr/MCFBUkDKLWK3G9HVXmabKz9U5MlIAIuvuzkiOicRYs8XJLxX+xahD+mLiiCYDqF9dKAgtzKP1A==}
-    engines: {node: '>=18'}
 
   run-applescript@7.1.0:
     resolution: {integrity: sha512-DPe5pVFaAsinSaV6QjQ6gdiedWDcRCbUuiQfQa2wmWV7+xC9bGulGI8+TdRmoFkAPaBXk8CrAbnlY2ISniJ47Q==}
@@ -9833,6 +9763,10 @@ packages:
     resolution: {integrity: sha512-VMbMxbDeehAxpOtWJXlcUS5E8iXh6QmN+BkRX1GARS3wRaXEEgzCcB10gTQazO42tpNIya8xIyNx8fll1OFPrg==}
     engines: {node: '>= 0.8.0'}
 
+  send@1.2.1:
+    resolution: {integrity: sha512-1gnZf7DFcoIcajTjTwjwuDjzuz4PPcY2StKPlsGAQ1+YH20IRVrBaXSWmdjowTJ6u8Rc01PoYOGHXfP1mYcZNQ==}
+    engines: {node: '>= 18'}
+
   serialize-javascript@7.1.4:
     resolution: {integrity: sha512-FqlEuoTq/zRmA4Lg6aOqyH3lCHbUtCB0bmHCeFniX2GBdDqMJM3FwdvEhlE5Pim1dlt2FfBdVPmUNNiGhhKqpw==}
     engines: {node: '>=20.0.0'}
@@ -9844,6 +9778,10 @@ packages:
   serve-static@1.16.3:
     resolution: {integrity: sha512-x0RTqQel6g5SY7Lg6ZreMmsOzncHFU7nhnRWkKgWuMTu5NN0DR5oruckMqRvacAN9d5w6ARnRBXl9xhDCgfMeA==}
     engines: {node: '>= 0.8.0'}
+
+  serve-static@2.2.1:
+    resolution: {integrity: sha512-xRXBn0pPqQTVQiC8wyQrKs2MOlX24zQ0POGaj0kultvoOCstBQM5yvOhAVSUwOMjQtTvsPWoNCHfPGwaaQJhTw==}
+    engines: {node: '>= 18'}
 
   set-function-length@1.2.2:
     resolution: {integrity: sha512-pgRc4hJ4/sNjWCSS9AmnS40x3bNMDTknHgL5UaMBTMyJnU90EgWh1Rz+MC9eFu4BuN/UwZjKQuY/1v3rM7HMfg==}
@@ -9965,9 +9903,6 @@ packages:
 
   source-map-support@0.5.13:
     resolution: {integrity: sha512-SHSKFHadjVA5oR4PPqhtAVdcBWwRYVd6g6cAXnIbRiIwc2EhPrTuKUBdSLvlEKyIP3GCf89fltvcZiP9MMFA1w==}
-
-  source-map-support@0.5.19:
-    resolution: {integrity: sha512-Wonm7zOCIJzBGQdB+thsPar0kYuCIzYvxZwlBa87yi/Mdjv7Tip2cyVbLj5o0cFPN4EVkuTwb3GDDyUx2DGnGw==}
 
   source-map-support@0.5.21:
     resolution: {integrity: sha512-uBHU3L3czsIyYXKX88fdrGovxdSCoTGDRZ6SYXtSRxLZUzHg5P/66Ht6uoUlHu9EZod+inXhKo3qQgwXUT/y1w==}
@@ -10624,6 +10559,10 @@ packages:
     resolution: {integrity: sha512-TkRKr9sUTxEH8MdfuCSP7VizJyzRNMjj2J2do2Jr3Kym598JVdEksuzPQCnlFPW4ky9Q+iA+ma9BGm06XQBy8g==}
     engines: {node: '>= 0.6'}
 
+  type-is@2.1.0:
+    resolution: {integrity: sha512-faYHw0anBbc/kWF3zFTEnxSFOAGUX9GFbOBthvDdLsIlEoWOFOtS0zgCiQYwIskL9iGXZL3kAXD8OoZ4GmMATA==}
+    engines: {node: '>= 18'}
+
   typed-array-buffer@1.0.3:
     resolution: {integrity: sha512-nAYYwfY3qnzX30IkA6AQZjVbtK6duGontcQm1WSG1MD94YLqK0515GNApXkoxKOWMusVssAHWLh9SeaoefYFGw==}
     engines: {node: '>= 0.4'}
@@ -10642,9 +10581,6 @@ packages:
 
   typed-assert@1.0.9:
     resolution: {integrity: sha512-KNNZtayBCtmnNmbo5mG47p1XsCyrx6iVqomjcZnec/1Y5GGARaxPs6r49RnSPeUP3YjNYiU9sQHAtY4BBvnZwg==}
-
-  typedarray@0.0.6:
-    resolution: {integrity: sha512-/aCDEGatGvZ2BIk+HmLf4ifCJFwvKFNb9/JeZPMulfgFracn9QFcAf5GO8B/mweUjSoblS5In0cWhqpfs/5PQA==}
 
   typeorm@0.3.31:
     resolution: {integrity: sha512-6u9EFtdLBgHjnPm78NStVeM+I/1MolTzKykDDcydzKUkh6E++YS6XViU/fePJbvDvEGU4Xq34KOM/CLeer9I2A==}
@@ -10738,10 +10674,6 @@ packages:
 
   undici-types@5.26.5:
     resolution: {integrity: sha512-JlCMO+ehdEIKqlFxk6IfVoAUVmgz7cU7zD/h9XZ0qzeosSHmUJVOzSQvvYSYWXkFXC+IfLKSIffhv0sVZup6pA==}
-
-  undici@7.29.0:
-    resolution: {integrity: sha512-IDxfleLmmbSskfWSUATiN1nfn2rDuvnMOqb5CWR92iIfojA0Ud+ulOAAEQ57LPr9rWmsreUyf5lwyao+7GNNVw==}
-    engines: {node: '>=20.18.1'}
 
   undici@7.30.1:
     resolution: {integrity: sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg==}
@@ -10862,11 +10794,6 @@ packages:
 
   uuid@8.3.2:
     resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
-    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
-    hasBin: true
-
-  uuid@9.0.1:
-    resolution: {integrity: sha512-b+1eJOlsR9K8HJpow9Ok3fiWOWSIcIzXodvv0rQjVoOVNpWMpxf1wZNpt4y9h10odCNrqnYp1OBzRktckBe3sA==}
     deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
@@ -12722,8 +12649,6 @@ snapshots:
       - supports-color
       - ts-node
 
-  '@jest/diff-sequences@30.0.1': {}
-
   '@jest/diff-sequences@30.3.0': {}
 
   '@jest/diff-sequences@30.5.0': {}
@@ -12879,34 +12804,6 @@ snapshots:
       jest-message-util: 30.3.0
       jest-util: 30.3.0
       jest-worker: 30.3.0
-      slash: 3.0.0
-      string-length: 4.0.2
-      v8-to-istanbul: 9.3.0
-    transitivePeerDependencies:
-      - supports-color
-
-  '@jest/reporters@30.5.2':
-    dependencies:
-      '@bcoe/v8-coverage': 0.2.3
-      '@jest/console': 30.5.2
-      '@jest/test-result': 30.5.2
-      '@jest/transform': 30.5.2
-      '@jest/types': 30.5.1
-      '@jridgewell/trace-mapping': 0.3.31
-      '@types/node': 18.19.99
-      chalk: 4.1.2
-      collect-v8-coverage: 1.0.3
-      exit-x: 0.2.2
-      glob: 13.0.7
-      graceful-fs: 4.2.12
-      istanbul-lib-coverage: 3.2.2
-      istanbul-lib-instrument: 6.0.3
-      istanbul-lib-report: 3.0.1
-      istanbul-lib-source-maps: 5.0.6
-      istanbul-reports: 3.2.0
-      jest-message-util: 30.5.1
-      jest-util: 30.5.1
-      jest-worker: 30.5.1
       slash: 3.0.0
       string-length: 4.0.2
       v8-to-istanbul: 9.3.0
@@ -13422,11 +13319,12 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
-  '@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2)':
+  '@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)':
     dependencies:
-      file-type: 20.4.1
+      file-type: 21.3.4
       iterare: 1.2.1
-      reflect-metadata: 0.1.14
+      load-esm: 1.0.3
+      reflect-metadata: 0.2.2
       rxjs: 7.8.2
       tslib: 2.8.1
       uid: 2.0.2
@@ -13436,36 +13334,33 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@nestjs/core@10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/platform-express@10.4.22)(encoding@0.1.13)(reflect-metadata@0.1.14)(rxjs@7.8.2)':
+  '@nestjs/core@11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@11.2.12)(reflect-metadata@0.2.2)(rxjs@7.8.2)':
     dependencies:
-      '@nestjs/common': 10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2)
-      '@nuxtjs/opencollective': 0.3.2(encoding@0.1.13)
+      '@nestjs/common': 11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       fast-safe-stringify: 2.1.1
       iterare: 1.2.1
-      path-to-regexp: 3.3.0
-      reflect-metadata: 0.1.14
+      path-to-regexp: 8.4.2
+      reflect-metadata: 0.2.2
       rxjs: 7.8.2
       tslib: 2.8.1
       uid: 2.0.2
     optionalDependencies:
-      '@nestjs/platform-express': 10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@10.4.22)
-    transitivePeerDependencies:
-      - encoding
+      '@nestjs/platform-express': 11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.2.12)
 
-  '@nestjs/event-emitter@2.1.1(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@10.4.22)':
+  '@nestjs/event-emitter@3.1.0(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.2.12)':
     dependencies:
-      '@nestjs/common': 10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2)
-      '@nestjs/core': 10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/platform-express@10.4.22)(encoding@0.1.13)(reflect-metadata@0.1.14)(rxjs@7.8.2)
+      '@nestjs/common': 11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/core': 11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@11.2.12)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       eventemitter2: 6.4.9
 
-  '@nestjs/platform-express@10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@10.4.22)':
+  '@nestjs/platform-express@11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.2.12)':
     dependencies:
-      '@nestjs/common': 10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2)
-      '@nestjs/core': 10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/platform-express@10.4.22)(encoding@0.1.13)(reflect-metadata@0.1.14)(rxjs@7.8.2)
-      body-parser: 1.20.4
-      cors: 2.8.5
-      express: 4.22.1
-      multer: 2.0.2
+      '@nestjs/common': 11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/core': 11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@11.2.12)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      cors: 2.8.6
+      express: 5.2.1
+      multer: 2.5.0
+      path-to-regexp: 8.4.2
       tslib: 2.8.1
     transitivePeerDependencies:
       - supports-color
@@ -13483,22 +13378,21 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@nestjs/testing@10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@10.4.22)(@nestjs/platform-express@10.4.22)':
+  '@nestjs/testing@11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.2.12)(@nestjs/platform-express@11.2.12)':
     dependencies:
-      '@nestjs/common': 10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2)
-      '@nestjs/core': 10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/platform-express@10.4.22)(encoding@0.1.13)(reflect-metadata@0.1.14)(rxjs@7.8.2)
+      '@nestjs/common': 11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/core': 11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@11.2.12)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       tslib: 2.8.1
     optionalDependencies:
-      '@nestjs/platform-express': 10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@10.4.22)
+      '@nestjs/platform-express': 11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.2.12)
 
-  '@nestjs/typeorm@10.0.2(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/core@10.4.22)(reflect-metadata@0.1.14)(rxjs@7.8.2)(typeorm@0.3.31(babel-plugin-macros@3.1.0)(pg@8.23.1)(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))':
+  '@nestjs/typeorm@11.0.3(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.2.12)(reflect-metadata@0.2.2)(rxjs@7.8.2)(typeorm@0.3.31(babel-plugin-macros@3.1.0)(pg@8.23.1)(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))':
     dependencies:
-      '@nestjs/common': 10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2)
-      '@nestjs/core': 10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/platform-express@10.4.22)(encoding@0.1.13)(reflect-metadata@0.1.14)(rxjs@7.8.2)
-      reflect-metadata: 0.1.14
+      '@nestjs/common': 11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/core': 11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@11.2.12)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      reflect-metadata: 0.2.2
       rxjs: 7.8.2
       typeorm: 0.3.31(babel-plugin-macros@3.1.0)(pg@8.23.1)(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))
-      uuid: 9.0.1
 
   '@next/env@15.5.29': {}
 
@@ -13547,21 +13441,12 @@ snapshots:
 
   '@nolyfill/is-core-module@1.0.39': {}
 
-  '@nuxtjs/opencollective@0.3.2(encoding@0.1.13)':
+  '@nx/cypress@24.1.0(317442a06b2d6e449c2caf27e318928f)':
     dependencies:
-      chalk: 4.1.2
-      consola: 2.15.3
-      node-fetch: 2.7.0(encoding@0.1.13)
-    transitivePeerDependencies:
-      - encoding
-
-  '@nx/cypress@23.3.3(8ff45af9a16cd7414fea69b608895192)':
-    dependencies:
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/eslint': 23.3.3(5939e4cae7e8c60c8fa52d6143be8cec)
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/eslint': 24.1.0(052bb9f2002b0d1e485b3d6949475ede)
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
-      detect-port: 2.1.0
       semver: 7.8.6
       tree-kill: 1.2.2
       tslib: 2.9.1
@@ -13580,24 +13465,6 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/devkit@23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))':
-    dependencies:
-      ejs: 5.0.1
-      minimatch: 10.2.5
-      nx: 23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24))
-      semver: 7.8.6
-      tslib: 2.9.1
-      yargs-parser: 21.1.1
-
-  '@nx/devkit@24.1.0(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))':
-    dependencies:
-      ejs: 5.0.1
-      minimatch: 11.0.8
-      nx: 23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24))
-      semver: 7.8.6
-      tslib: 2.9.1
-      yargs-parser: 21.1.1
-
   '@nx/devkit@24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))':
     dependencies:
       ejs: 5.0.1
@@ -13607,51 +13474,53 @@ snapshots:
       tslib: 2.9.1
       yargs-parser: 21.1.1
 
-  '@nx/docker@23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))':
+  '@nx/docker@24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))':
     dependencies:
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
       tslib: 2.9.1
     transitivePeerDependencies:
       - nx
 
-  '@nx/eslint-plugin@23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@typescript-eslint/parser@8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3))(eslint-config-prettier@10.1.9(eslint@9.9.1(jiti@2.4.2)))(eslint@9.9.1(jiti@2.4.2))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)':
+  '@nx/eslint-plugin@24.1.0(@babel/traverse@7.29.16)(@eslint/js@9.9.1)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@typescript-eslint/parser@8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3))(eslint-config-prettier@10.1.9(eslint@9.9.1(jiti@2.4.2)))(eslint@9.9.1(jiti@2.4.2))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript-eslint@8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       '@typescript-eslint/type-utils': 8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.73.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3)
       confusing-browser-globals: 1.0.11
+      eslint: 9.9.1(jiti@2.4.2)
       globals: 17.14.0
       jsonc-eslint-parser: 2.4.2
       picocolors: 1.1.1
       semver: 7.8.6
       tslib: 2.9.1
     optionalDependencies:
+      '@eslint/js': 9.9.1
       '@typescript-eslint/parser': 8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3)
       eslint-config-prettier: 10.1.9(eslint@9.9.1(jiti@2.4.2))
+      typescript: 6.0.3
+      typescript-eslint: 8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3)
     transitivePeerDependencies:
       - '@babel/traverse'
       - '@swc-node/register'
       - '@swc/cli'
       - '@swc/core'
       - '@typescript/native'
-      - eslint
       - nx
       - supports-color
-      - typescript
       - verdaccio
 
-  '@nx/eslint@23.3.3(5939e4cae7e8c60c8fa52d6143be8cec)':
+  '@nx/eslint@24.1.0(052bb9f2002b0d1e485b3d6949475ede)':
     dependencies:
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
       eslint: 9.9.1(jiti@2.4.2)
       semver: 7.8.6
       tslib: 2.9.1
       typescript: 6.0.3
     optionalDependencies:
-      '@nx/jest': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)
+      '@nx/jest': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)
       '@zkochan/js-yaml': 0.0.7
     transitivePeerDependencies:
       - '@babel/traverse'
@@ -13662,40 +13531,17 @@ snapshots:
       - supports-color
       - verdaccio
 
-  '@nx/eslint@24.1.0(5939e4cae7e8c60c8fa52d6143be8cec)':
+  '@nx/jest@24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
-      '@nx/devkit': 24.1.0(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)
-      eslint: 9.9.1(jiti@2.4.2)
-      semver: 7.8.6
-      tslib: 2.9.1
-      typescript: 6.0.3
-    optionalDependencies:
-      '@nx/jest': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)
-      '@zkochan/js-yaml': 0.0.7
-    transitivePeerDependencies:
-      - '@babel/traverse'
-      - '@swc-node/register'
-      - '@swc/cli'
-      - '@swc/core'
-      - nx
-      - supports-color
-      - verdaccio
-
-  '@nx/jest@23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)':
-    dependencies:
-      '@jest/reporters': 30.5.2
-      '@jest/test-result': 30.5.2
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       identity-obj-proxy: 3.0.0
       jest-config: 30.5.2(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))
       jest-resolve: 30.5.1
-      jest-util: 30.0.5
       jsonc-parser: 3.3.1
-      minimatch: 10.2.5
-      picocolors: 1.1.1
+      minimatch: 11.0.8
+      picomatch: 4.0.7
       resolve.exports: 2.0.3
       semver: 7.8.6
       tslib: 2.9.1
@@ -13703,6 +13549,7 @@ snapshots:
     optionalDependencies:
       jest: 30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))
       ts-jest: 29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3)
+      typescript: 6.0.3
     transitivePeerDependencies:
       - '@babel/traverse'
       - '@swc-node/register'
@@ -13711,14 +13558,12 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
       - esbuild-register
-      - node-notifier
       - nx
       - supports-color
       - ts-node
-      - typescript
       - verdaccio
 
-  '@nx/js@23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))':
+  '@nx/js@24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
       '@babel/core': 7.29.16
       '@babel/plugin-proposal-decorators': 7.29.7(@babel/core@7.29.16)
@@ -13730,47 +13575,7 @@ snapshots:
       '@babel/preset-env': 7.29.14(@babel/core@7.29.16)
       '@babel/preset-typescript': 7.29.16(@babel/core@7.29.16)
       '@babel/runtime': 7.29.16
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/workspace': 23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24))
-      '@zkochan/js-yaml': 0.0.7
-      babel-plugin-const-enum: 1.2.0(@babel/core@7.29.16)
-      babel-plugin-macros: 3.1.0
-      babel-plugin-transform-typescript-metadata: 0.3.2(@babel/core@7.29.16)(@babel/traverse@7.29.16)
-      chalk: 4.1.2
-      columnify: 1.6.0
-      detect-port: 2.1.0
-      ignore: 7.0.17
-      js-tokens: 4.0.0
-      jsonc-parser: 3.3.1
-      npm-run-path: 4.0.1
-      picocolors: 1.1.1
-      picomatch: 4.0.4
-      semver: 7.8.6
-      source-map-support: 0.5.19
-      tinyglobby: 0.2.17
-      tslib: 2.9.1
-    optionalDependencies:
-      '@swc/cli': 0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24))
-    transitivePeerDependencies:
-      - '@babel/traverse'
-      - '@swc-node/register'
-      - '@swc/core'
-      - nx
-      - supports-color
-
-  '@nx/js@24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)':
-    dependencies:
-      '@babel/core': 7.29.16
-      '@babel/plugin-proposal-decorators': 7.29.7(@babel/core@7.29.16)
-      '@babel/plugin-transform-class-properties': 7.29.7(@babel/core@7.29.16)
-      '@babel/plugin-transform-class-static-block': 7.29.14(@babel/core@7.29.16)
-      '@babel/plugin-transform-private-methods': 7.29.7(@babel/core@7.29.16)
-      '@babel/plugin-transform-private-property-in-object': 7.29.16(@babel/core@7.29.16)
-      '@babel/plugin-transform-runtime': 7.29.7(@babel/core@7.29.16)
-      '@babel/preset-env': 7.29.14(@babel/core@7.29.16)
-      '@babel/preset-typescript': 7.29.16(@babel/core@7.29.16)
-      '@babel/runtime': 7.29.16
-      '@nx/devkit': 24.1.0(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
       '@nx/workspace': 24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3)
       '@zkochan/js-yaml': 0.0.7
       babel-plugin-const-enum: 1.2.0(@babel/core@7.29.16)
@@ -13791,7 +13596,7 @@ snapshots:
       tslib: 2.9.1
     optionalDependencies:
       '@swc/cli': 0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24))
-      nx: 23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24))
+      nx: 24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3)
       typescript: 6.0.3
     transitivePeerDependencies:
       - '@babel/traverse'
@@ -13799,23 +13604,21 @@ snapshots:
       - '@swc/core'
       - supports-color
 
-  '@nx/nest@23.3.3(9535eaa83cdbf55abf5c5226d4aa4b09)':
+  '@nx/nest@24.1.0(4a3afac3f0ee0e015580d9c22ba71139)':
     dependencies:
       '@nestjs/schematics': 11.1.0(prettier@2.8.8)(typescript@6.0.3)
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/eslint': 23.3.3(5939e4cae7e8c60c8fa52d6143be8cec)
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/node': 23.3.3(08a049f27eebf8e24fc7d3589ce169bb)
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
+      '@nx/node': 24.1.0(ec172accfa6bae062cddb1e833f42f10)
       semver: 7.8.6
       tslib: 2.9.1
     optionalDependencies:
-      '@nestjs/common': 10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2)
-      '@nestjs/core': 10.4.22(@nestjs/common@10.4.22(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.1.14)(rxjs@7.8.2))(@nestjs/platform-express@10.4.22)(encoding@0.1.13)(reflect-metadata@0.1.14)(rxjs@7.8.2)
-      reflect-metadata: 0.1.14
+      '@nestjs/common': 11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/core': 11.2.12(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.14.4)(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@11.2.12)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      reflect-metadata: 0.2.2
       rxjs: 7.8.2
     transitivePeerDependencies:
       - '@babel/traverse'
-      - '@nx/jest'
       - '@swc-node/register'
       - '@swc/cli'
       - '@swc/core'
@@ -13829,7 +13632,6 @@ snapshots:
       - fastify
       - jest
       - koa
-      - node-notifier
       - nx
       - prettier
       - supports-color
@@ -13838,14 +13640,14 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/next@23.3.3(460bbcbf1d0736ad6e79c3db5bda7c23)':
+  '@nx/next@24.1.0(009f02ab5326609cf73db20d38fbac90)':
     dependencies:
       '@babel/plugin-proposal-decorators': 7.29.7(@babel/core@7.29.16)
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/eslint': 23.3.3(5939e4cae7e8c60c8fa52d6143be8cec)
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/react': 23.3.3(a65287865c96a32d3fb87a82dffce160)
-      '@nx/web': 23.3.3(335ba72d7ae19aae67de93d8e27967e3)
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/eslint': 24.1.0(052bb9f2002b0d1e485b3d6949475ede)
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
+      '@nx/react': 24.1.0(a640e0882cd41c95f3ccc9acb4033ebd)
+      '@nx/web': 24.1.0(9a93ead9fbd834d33d19876109756bbc)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       copy-webpack-plugin: 14.0.0(webpack@5.113.0)
       ignore: 7.0.17
@@ -13854,13 +13656,12 @@ snapshots:
       tslib: 2.9.1
       webpack-merge: 5.10.0
     optionalDependencies:
-      '@nx/webpack': 23.3.3(@babel/traverse@7.29.16)(@rspack/core@1.6.8(@swc/helpers@0.5.24))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(esbuild@0.18.20)(html-webpack-plugin@5.6.8(@rspack/core@1.6.8(@swc/helpers@0.5.24))(webpack@5.113.0))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(webpack-cli@7.3.1)(webpack-dev-server@5.2.7)(webpack@5.113.0)
+      '@nx/webpack': 24.1.0(@babel/traverse@7.29.16)(@rspack/core@1.6.8(@swc/helpers@0.5.24))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(esbuild@0.18.20)(html-webpack-plugin@5.6.8(@rspack/core@1.6.8(@swc/helpers@0.5.24))(webpack@5.113.0))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(webpack-cli@7.3.1)(webpack-dev-server@5.2.7)(webpack@5.113.0)
     transitivePeerDependencies:
       - '@babel/core'
       - '@babel/traverse'
       - '@nx/cypress'
       - '@nx/jest'
-      - '@nx/module-federation'
       - '@nx/playwright'
       - '@nx/vite'
       - '@swc-node/register'
@@ -13870,8 +13671,6 @@ snapshots:
       - babel-plugin-react-compiler
       - debug
       - eslint
-      - express
-      - http-proxy-middleware
       - nx
       - react
       - react-dom
@@ -13882,19 +13681,19 @@ snapshots:
       - vitest
       - webpack
 
-  '@nx/node@23.3.3(08a049f27eebf8e24fc7d3589ce169bb)':
+  '@nx/node@24.1.0(ec172accfa6bae062cddb1e833f42f10)':
     dependencies:
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/docker': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/eslint': 23.3.3(5939e4cae7e8c60c8fa52d6143be8cec)
-      '@nx/jest': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/docker': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/eslint': 24.1.0(052bb9f2002b0d1e485b3d6949475ede)
+      '@nx/jest': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
       kill-port: 1.6.1
       semver: 7.8.6
       tcp-port-used: 1.0.3
       tslib: 2.9.1
     optionalDependencies:
-      express: 4.22.3
+      express: 5.2.1
     transitivePeerDependencies:
       - '@babel/traverse'
       - '@swc-node/register'
@@ -13906,7 +13705,6 @@ snapshots:
       - esbuild-register
       - eslint
       - jest
-      - node-notifier
       - nx
       - supports-color
       - ts-jest
@@ -13914,83 +13712,52 @@ snapshots:
       - typescript
       - verdaccio
 
-  '@nx/nx-darwin-arm64@23.3.3':
-    optional: true
-
   '@nx/nx-darwin-arm64@24.1.0':
-    optional: true
-
-  '@nx/nx-darwin-x64@23.3.3':
     optional: true
 
   '@nx/nx-darwin-x64@24.1.0':
     optional: true
 
-  '@nx/nx-freebsd-x64@23.3.3':
-    optional: true
-
   '@nx/nx-freebsd-x64@24.1.0':
-    optional: true
-
-  '@nx/nx-linux-arm-gnueabihf@23.3.3':
     optional: true
 
   '@nx/nx-linux-arm-gnueabihf@24.1.0':
     optional: true
 
-  '@nx/nx-linux-arm64-gnu@23.3.3':
-    optional: true
-
   '@nx/nx-linux-arm64-gnu@24.1.0':
-    optional: true
-
-  '@nx/nx-linux-arm64-musl@23.3.3':
     optional: true
 
   '@nx/nx-linux-arm64-musl@24.1.0':
     optional: true
 
-  '@nx/nx-linux-x64-gnu@23.3.3':
-    optional: true
-
   '@nx/nx-linux-x64-gnu@24.1.0':
-    optional: true
-
-  '@nx/nx-linux-x64-musl@23.3.3':
     optional: true
 
   '@nx/nx-linux-x64-musl@24.1.0':
     optional: true
 
-  '@nx/nx-win32-arm64-msvc@23.3.3':
-    optional: true
-
   '@nx/nx-win32-arm64-msvc@24.1.0':
-    optional: true
-
-  '@nx/nx-win32-x64-msvc@23.3.3':
     optional: true
 
   '@nx/nx-win32-x64-msvc@24.1.0':
     optional: true
 
-  '@nx/react@23.3.3(a65287865c96a32d3fb87a82dffce160)':
+  '@nx/react@24.1.0(a640e0882cd41c95f3ccc9acb4033ebd)':
     dependencies:
       '@babel/preset-react': 7.29.7(@babel/core@7.29.16)
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/eslint': 23.3.3(5939e4cae7e8c60c8fa52d6143be8cec)
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/web': 23.3.3(335ba72d7ae19aae67de93d8e27967e3)
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/eslint': 24.1.0(052bb9f2002b0d1e485b3d6949475ede)
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
+      '@nx/web': 24.1.0(9a93ead9fbd834d33d19876109756bbc)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
-      minimatch: 10.2.5
+      minimatch: 11.0.8
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       semver: 7.8.6
       tslib: 2.9.1
     optionalDependencies:
-      '@nx/vite': 23.3.3(@babel/traverse@7.29.16)(@nx/eslint@23.3.3(5939e4cae7e8c60c8fa52d6143be8cec))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)
-      express: 4.22.3
-      http-proxy-middleware: 3.0.11
+      '@nx/vite': 24.1.0(@babel/traverse@7.29.16)(@nx/eslint@24.1.0(052bb9f2002b0d1e485b3d6949475ede))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)
+      typescript: 6.0.3
     transitivePeerDependencies:
       - '@babel/core'
       - '@babel/traverse'
@@ -14006,22 +13773,22 @@ snapshots:
       - eslint
       - nx
       - supports-color
-      - typescript
       - verdaccio
       - vite
       - vitest
 
-  '@nx/storybook@24.1.0(433f7e2329686a5af78edca9d9940471)':
+  '@nx/storybook@24.1.0(57bffbe667d9eeff87890014354f2714)':
     dependencies:
-      '@nx/devkit': 24.1.0(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/eslint': 24.1.0(5939e4cae7e8c60c8fa52d6143be8cec)
-      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/eslint': 24.1.0(052bb9f2002b0d1e485b3d6949475ede)
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       semver: 7.8.6
       storybook: 10.6.9(@types/react@19.3.3)(prettier@2.8.8)(react@19.3.1)
       tslib: 2.9.1
     optionalDependencies:
-      '@nx/cypress': 23.3.3(8ff45af9a16cd7414fea69b608895192)
+      '@nx/cypress': 24.1.0(317442a06b2d6e449c2caf27e318928f)
+      '@nx/web': 24.1.0(9a93ead9fbd834d33d19876109756bbc)
       typescript: 6.0.3
     transitivePeerDependencies:
       - '@babel/traverse'
@@ -14035,18 +13802,19 @@ snapshots:
       - supports-color
       - verdaccio
 
-  '@nx/vite@23.3.3(@babel/traverse@7.29.16)(@nx/eslint@23.3.3(5939e4cae7e8c60c8fa52d6143be8cec))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)':
+  '@nx/vite@24.1.0(@babel/traverse@7.29.16)(@nx/eslint@24.1.0(052bb9f2002b0d1e485b3d6949475ede))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)':
     dependencies:
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/vitest': 23.3.3(@babel/traverse@7.29.16)(@nx/eslint@23.3.3(5939e4cae7e8c60c8fa52d6143be8cec))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
+      '@nx/vitest': 24.1.0(@babel/traverse@7.29.16)(@nx/eslint@24.1.0(052bb9f2002b0d1e485b3d6949475ede))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       ajv: 8.20.0
-      picomatch: 4.0.4
+      picomatch: 4.0.7
       semver: 7.8.6
-      tsconfig-paths: 4.2.0
       tslib: 2.9.1
       vite: 8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0)
+    optionalDependencies:
+      typescript: 6.0.3
     transitivePeerDependencies:
       - '@babel/traverse'
       - '@nx/eslint'
@@ -14055,19 +13823,19 @@ snapshots:
       - '@swc/core'
       - nx
       - supports-color
-      - typescript
       - verdaccio
       - vitest
 
-  '@nx/vitest@23.3.3(@babel/traverse@7.29.16)(@nx/eslint@23.3.3(5939e4cae7e8c60c8fa52d6143be8cec))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)':
+  '@nx/vitest@24.1.0(@babel/traverse@7.29.16)(@nx/eslint@24.1.0(052bb9f2002b0d1e485b3d6949475ede))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)':
     dependencies:
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       semver: 7.8.6
       tslib: 2.9.1
     optionalDependencies:
-      '@nx/eslint': 23.3.3(5939e4cae7e8c60c8fa52d6143be8cec)
+      '@nx/eslint': 24.1.0(052bb9f2002b0d1e485b3d6949475ede)
+      typescript: 6.0.3
       vite: 8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0)
       vitest: 5.1.2(@types/node@18.19.99)(@vitest/coverage-v8@0.32.4)(@vitest/ui@5.1.2)(jsdom@22.1.0)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))
     transitivePeerDependencies:
@@ -14077,23 +13845,22 @@ snapshots:
       - '@swc/core'
       - nx
       - supports-color
-      - typescript
       - verdaccio
 
-  '@nx/web@23.3.3(335ba72d7ae19aae67de93d8e27967e3)':
+  '@nx/web@24.1.0(9a93ead9fbd834d33d19876109756bbc)':
     dependencies:
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
       detect-port: 2.1.0
       http-server: 14.1.1
       picocolors: 1.1.1
       tslib: 2.9.1
     optionalDependencies:
-      '@nx/cypress': 23.3.3(8ff45af9a16cd7414fea69b608895192)
-      '@nx/eslint': 23.3.3(5939e4cae7e8c60c8fa52d6143be8cec)
-      '@nx/jest': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)
-      '@nx/vite': 23.3.3(@babel/traverse@7.29.16)(@nx/eslint@23.3.3(5939e4cae7e8c60c8fa52d6143be8cec))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)
-      '@nx/webpack': 23.3.3(@babel/traverse@7.29.16)(@rspack/core@1.6.8(@swc/helpers@0.5.24))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(esbuild@0.18.20)(html-webpack-plugin@5.6.8(@rspack/core@1.6.8(@swc/helpers@0.5.24))(webpack@5.113.0))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(webpack-cli@7.3.1)(webpack-dev-server@5.2.7)(webpack@5.113.0)
+      '@nx/cypress': 24.1.0(317442a06b2d6e449c2caf27e318928f)
+      '@nx/eslint': 24.1.0(052bb9f2002b0d1e485b3d6949475ede)
+      '@nx/jest': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(ts-jest@29.4.15(@babel/core@7.29.16)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.3.0(@babel/core@7.29.16))(esbuild@0.18.20)(jest-util@30.0.5)(jest@30.3.0(@types/node@18.19.99)(babel-plugin-macros@3.1.0)(esbuild-register@3.6.0(esbuild@0.18.20))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)))(typescript@6.0.3))(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3))(typescript@6.0.3)
+      '@nx/vite': 24.1.0(@babel/traverse@7.29.16)(@nx/eslint@24.1.0(052bb9f2002b0d1e485b3d6949475ede))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(vite@8.4.0(@types/node@18.19.99)(esbuild@0.18.20)(jiti@2.4.2)(less@4.1.3)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.0))(vitest@5.1.2)
+      '@nx/webpack': 24.1.0(@babel/traverse@7.29.16)(@rspack/core@1.6.8(@swc/helpers@0.5.24))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(esbuild@0.18.20)(html-webpack-plugin@5.6.8(@rspack/core@1.6.8(@swc/helpers@0.5.24))(webpack@5.113.0))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(webpack-cli@7.3.1)(webpack-dev-server@5.2.7)(webpack@5.113.0)
     transitivePeerDependencies:
       - '@babel/traverse'
       - '@swc-node/register'
@@ -14102,13 +13869,14 @@ snapshots:
       - debug
       - nx
       - supports-color
+      - typescript
       - verdaccio
 
-  '@nx/webpack@23.3.3(@babel/traverse@7.29.16)(@rspack/core@1.6.8(@swc/helpers@0.5.24))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(esbuild@0.18.20)(html-webpack-plugin@5.6.8(@rspack/core@1.6.8(@swc/helpers@0.5.24))(webpack@5.113.0))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))(typescript@6.0.3)(webpack-cli@7.3.1)(webpack-dev-server@5.2.7)(webpack@5.113.0)':
+  '@nx/webpack@24.1.0(@babel/traverse@7.29.16)(@rspack/core@1.6.8(@swc/helpers@0.5.24))(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(esbuild@0.18.20)(html-webpack-plugin@5.6.8(@rspack/core@1.6.8(@swc/helpers@0.5.24))(webpack@5.113.0))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)(webpack-cli@7.3.1)(webpack-dev-server@5.2.7)(webpack@5.113.0)':
     dependencies:
       '@babel/core': 7.29.16
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@nx/js': 23.3.3(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
+      '@nx/devkit': 24.1.0(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))
+      '@nx/js': 24.1.0(@babel/traverse@7.29.16)(@swc/cli@0.8.2(@swc/core@1.16.22(@swc/helpers@0.5.24)))(@swc/core@1.16.22(@swc/helpers@0.5.24))(nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3))(typescript@6.0.3)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
       ajv: 8.20.0
       autoprefixer: 10.7.1(postcss@8.5.34)
@@ -14122,7 +13890,7 @@ snapshots:
       less-loader: 12.3.3(@rspack/core@1.6.8(@swc/helpers@0.5.24))(less@4.1.3)(webpack@5.113.0)
       license-webpack-plugin: 4.0.2(webpack@5.113.0)
       loader-utils: 2.0.4
-      mini-css-extract-plugin: 2.4.7(webpack@5.113.0)
+      mini-css-extract-plugin: 2.10.2(webpack@5.113.0)
       parse5: 4.0.0
       picocolors: 1.1.1
       postcss: 8.5.34
@@ -14167,20 +13935,6 @@ snapshots:
       - typescript
       - uglify-js
       - verdaccio
-
-  '@nx/workspace@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24))':
-    dependencies:
-      '@nx/devkit': 23.3.3(nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)))
-      '@zkochan/js-yaml': 0.0.7
-      chalk: 4.1.2
-      nx: 23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24))
-      picomatch: 4.0.4
-      semver: 7.8.6
-      tslib: 2.9.1
-      yargs-parser: 21.1.1
-    transitivePeerDependencies:
-      - '@swc-node/register'
-      - '@swc/core'
 
   '@nx/workspace@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3)':
     dependencies:
@@ -15841,14 +15595,6 @@ snapshots:
       esm-env: 1.2.2
       tmcp: 1.20.1(typescript@6.0.3)
 
-  '@tokenizer/inflate@0.2.7':
-    dependencies:
-      debug: 4.4.3(supports-color@8.1.1)
-      fflate: 0.8.3
-      token-types: 6.2.0
-    transitivePeerDependencies:
-      - supports-color
-
   '@tokenizer/inflate@0.4.1':
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
@@ -16122,6 +15868,15 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
+  '@typescript-eslint/project-service@8.73.0(typescript@6.0.3)':
+    dependencies:
+      '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
+      '@typescript-eslint/types': 8.74.0
+      debug: 4.4.3(supports-color@8.1.1)
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
   '@typescript-eslint/project-service@8.74.0(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
@@ -16131,10 +15886,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@typescript-eslint/scope-manager@8.73.0':
+    dependencies:
+      '@typescript-eslint/types': 8.73.0
+      '@typescript-eslint/visitor-keys': 8.73.0
+
   '@typescript-eslint/scope-manager@8.74.0':
     dependencies:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
+
+  '@typescript-eslint/tsconfig-utils@8.73.0(typescript@6.0.3)':
+    dependencies:
+      typescript: 6.0.3
 
   '@typescript-eslint/tsconfig-utils@8.74.0(typescript@6.0.3)':
     dependencies:
@@ -16153,7 +15917,24 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
+  '@typescript-eslint/types@8.73.0': {}
+
   '@typescript-eslint/types@8.74.0': {}
+
+  '@typescript-eslint/typescript-estree@8.73.0(typescript@6.0.3)':
+    dependencies:
+      '@typescript-eslint/project-service': 8.73.0(typescript@6.0.3)
+      '@typescript-eslint/tsconfig-utils': 8.73.0(typescript@6.0.3)
+      '@typescript-eslint/types': 8.73.0
+      '@typescript-eslint/visitor-keys': 8.73.0
+      debug: 4.4.3(supports-color@8.1.1)
+      minimatch: 11.0.9
+      semver: 7.8.6
+      tinyglobby: 0.2.17
+      ts-api-utils: 2.5.0(typescript@6.0.3)
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
 
   '@typescript-eslint/typescript-estree@8.74.0(typescript@6.0.3)':
     dependencies:
@@ -16170,6 +15951,18 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@typescript-eslint/utils@8.73.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3)':
+    dependencies:
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.9.1(jiti@2.4.2))
+      '@typescript-eslint/scope-manager': 8.73.0
+      '@typescript-eslint/types': 8.73.0
+      '@typescript-eslint/typescript-estree': 8.73.0(typescript@6.0.3)
+      eslint: 9.9.1(jiti@2.4.2)
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@typescript/native'
+      - supports-color
+
   '@typescript-eslint/utils@8.74.0(eslint@9.9.1(jiti@2.4.2))(typescript@6.0.3)':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@9.9.1(jiti@2.4.2))
@@ -16181,6 +15974,11 @@ snapshots:
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
+
+  '@typescript-eslint/visitor-keys@8.73.0':
+    dependencies:
+      '@typescript-eslint/types': 8.73.0
+      eslint-visitor-keys: 5.0.1
 
   '@typescript-eslint/visitor-keys@8.74.0':
     dependencies:
@@ -16579,6 +16377,12 @@ snapshots:
     dependencies:
       mime-types: 2.1.35
       negotiator: 0.6.3
+    optional: true
+
+  accepts@2.0.0:
+    dependencies:
+      mime-types: 3.0.2
+      negotiator: 1.1.0
 
   acorn-jsx@5.3.2(acorn@8.19.0):
     dependencies:
@@ -16715,7 +16519,8 @@ snapshots:
       call-bound: 1.0.4
       is-array-buffer: 3.0.5
 
-  array-flatten@1.1.1: {}
+  array-flatten@1.1.1:
+    optional: true
 
   array-includes@3.2.0:
     dependencies:
@@ -16849,7 +16654,7 @@ snapshots:
 
   axios@1.21.1:
     dependencies:
-      follow-redirects: 1.16.3(debug@4.4.3)
+      follow-redirects: 1.16.3
       form-data: 4.0.6
       https-proxy-agent: 5.0.1
       proxy-from-env: 2.1.0
@@ -17059,23 +16864,6 @@ snapshots:
 
   bn.js@5.2.5: {}
 
-  body-parser@1.20.4:
-    dependencies:
-      bytes: 3.1.2
-      content-type: 1.0.5
-      debug: 2.6.9
-      depd: 2.0.0
-      destroy: 1.2.0
-      http-errors: 2.0.1
-      iconv-lite: 0.4.24
-      on-finished: 2.4.2
-      qs: 6.14.3
-      raw-body: 2.5.3
-      type-is: 1.6.18
-      unpipe: 1.0.0
-    transitivePeerDependencies:
-      - supports-color
-
   body-parser@1.20.9:
     dependencies:
       bytes: 3.1.2
@@ -17093,6 +16881,20 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
     optional: true
+
+  body-parser@2.4.0:
+    dependencies:
+      bytes: 3.1.2
+      content-type: 2.1.0
+      debug: 4.4.3(supports-color@8.1.1)
+      http-errors: 2.0.1
+      iconv-lite: 0.7.3
+      on-finished: 2.4.2
+      qs: 6.17.1
+      raw-body: 3.0.2
+      type-is: 2.1.0
+    transitivePeerDependencies:
+      - supports-color
 
   bonjour-service@1.4.4:
     dependencies:
@@ -17200,10 +17002,6 @@ snapshots:
       ieee754: 1.2.1
 
   builtin-status-codes@3.0.0: {}
-
-  bundle-name@4.1.0:
-    dependencies:
-      run-applescript: 7.1.0
 
   bundle-name@4.1.1:
     dependencies:
@@ -17472,13 +17270,6 @@ snapshots:
 
   concat-map@0.0.1: {}
 
-  concat-stream@2.0.0:
-    dependencies:
-      buffer-from: 1.1.2
-      inherits: 2.0.4
-      readable-stream: 3.6.2
-      typedarray: 0.0.6
-
   confbox@0.1.8: {}
 
   confbox@0.3.2: {}
@@ -17488,8 +17279,6 @@ snapshots:
   connect-history-api-fallback@2.0.0:
     optional: true
 
-  consola@2.15.3: {}
-
   console-browserify@1.2.0: {}
 
   constants-browserify@1.0.0: {}
@@ -17497,10 +17286,15 @@ snapshots:
   content-disposition@0.5.4:
     dependencies:
       safe-buffer: 5.2.1
+    optional: true
+
+  content-disposition@1.1.0: {}
 
   content-disposition@2.0.1: {}
 
   content-type@1.0.5: {}
+
+  content-type@2.1.0: {}
 
   convert-hrtime@5.0.0: {}
 
@@ -17508,7 +17302,10 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  cookie-signature@1.0.7: {}
+  cookie-signature@1.0.7:
+    optional: true
+
+  cookie-signature@1.2.2: {}
 
   cookie@0.7.2: {}
 
@@ -17535,7 +17332,7 @@ snapshots:
 
   core-util-is@1.0.3: {}
 
-  cors@2.8.5:
+  cors@2.8.6:
     dependencies:
       object-assign: 4.1.1
       vary: 1.1.2
@@ -17837,6 +17634,7 @@ snapshots:
   debug@2.6.9:
     dependencies:
       ms: 2.0.0
+    optional: true
 
   debug@3.2.7(supports-color@8.1.1):
     dependencies:
@@ -17872,14 +17670,7 @@ snapshots:
 
   deepmerge@4.3.1: {}
 
-  default-browser-id@5.0.0: {}
-
   default-browser-id@5.0.1: {}
-
-  default-browser@5.2.1:
-    dependencies:
-      bundle-name: 4.1.1
-      default-browser-id: 5.0.1
 
   default-browser@5.5.1:
     dependencies:
@@ -17918,7 +17709,8 @@ snapshots:
       inherits: 2.0.4
       minimalistic-assert: 1.0.1
 
-  destroy@1.2.0: {}
+  destroy@1.2.0:
+    optional: true
 
   detect-libc@2.1.2: {}
 
@@ -18622,42 +18414,6 @@ snapshots:
       jest-mock: 30.5.2
       jest-util: 30.5.1
 
-  express@4.22.1:
-    dependencies:
-      accepts: 1.3.8
-      array-flatten: 1.1.1
-      body-parser: 1.20.4
-      content-disposition: 0.5.4
-      content-type: 1.0.5
-      cookie: 0.7.2
-      cookie-signature: 1.0.7
-      debug: 2.6.9
-      depd: 2.0.0
-      encodeurl: 2.0.3
-      escape-html: 1.0.3
-      etag: 1.8.1
-      finalhandler: 1.3.2
-      fresh: 0.5.2
-      http-errors: 2.0.1
-      merge-descriptors: 1.0.3
-      methods: 1.1.2
-      on-finished: 2.4.2
-      parseurl: 1.3.3
-      path-to-regexp: 0.1.13
-      proxy-addr: 2.0.8
-      qs: 6.14.3
-      range-parser: 1.2.1
-      safe-buffer: 5.2.1
-      send: 0.19.2
-      serve-static: 1.16.3
-      setprototypeof: 1.2.0
-      statuses: 2.0.2
-      type-is: 1.6.18
-      utils-merge: 1.0.1
-      vary: 1.1.2
-    transitivePeerDependencies:
-      - supports-color
-
   express@4.22.3:
     dependencies:
       accepts: 1.3.8
@@ -18694,6 +18450,39 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
     optional: true
+
+  express@5.2.1:
+    dependencies:
+      accepts: 2.0.0
+      body-parser: 2.4.0
+      content-disposition: 1.1.0
+      content-type: 1.0.5
+      cookie: 0.7.2
+      cookie-signature: 1.2.2
+      debug: 4.4.3(supports-color@8.1.1)
+      depd: 2.0.0
+      encodeurl: 2.0.3
+      escape-html: 1.0.3
+      etag: 1.8.1
+      finalhandler: 2.1.1
+      fresh: 2.0.0
+      http-errors: 2.0.1
+      merge-descriptors: 2.0.0
+      mime-types: 3.0.2
+      on-finished: 2.4.2
+      once: 1.4.0
+      parseurl: 1.3.3
+      proxy-addr: 2.0.8
+      qs: 6.17.1
+      range-parser: 1.3.0
+      router: 2.3.0
+      send: 1.2.1
+      serve-static: 2.2.1
+      statuses: 2.0.2
+      type-is: 2.1.0
+      vary: 1.1.2
+    transitivePeerDependencies:
+      - supports-color
 
   exsolve@1.2.0: {}
 
@@ -18782,15 +18571,6 @@ snapshots:
       fs-extra: 11.1.1
       ramda: 0.29.0
 
-  file-type@20.4.1:
-    dependencies:
-      '@tokenizer/inflate': 0.2.7
-      strtok3: 10.8.0
-      token-types: 6.2.0
-      uint8array-extras: 1.6.0
-    transitivePeerDependencies:
-      - supports-color
-
   file-type@21.3.4:
     dependencies:
       '@tokenizer/inflate': 0.4.1
@@ -18821,6 +18601,18 @@ snapshots:
       parseurl: 1.3.3
       statuses: 2.0.2
       unpipe: 1.0.0
+    transitivePeerDependencies:
+      - supports-color
+    optional: true
+
+  finalhandler@2.1.1:
+    dependencies:
+      debug: 4.4.3(supports-color@8.1.1)
+      encodeurl: 2.0.3
+      escape-html: 1.0.3
+      on-finished: 2.4.2
+      parseurl: 1.3.3
+      statuses: 2.0.2
     transitivePeerDependencies:
       - supports-color
 
@@ -18870,9 +18662,7 @@ snapshots:
 
   flatted@3.4.4: {}
 
-  follow-redirects@1.16.3(debug@4.4.3):
-    optionalDependencies:
-      debug: 4.4.3(supports-color@8.1.1)
+  follow-redirects@1.16.3: {}
 
   for-each@0.3.5:
     dependencies:
@@ -18933,7 +18723,10 @@ snapshots:
 
   fraction.js@5.3.4: {}
 
-  fresh@0.5.2: {}
+  fresh@0.5.2:
+    optional: true
+
+  fresh@2.0.0: {}
 
   fs-constants@1.0.0: {}
 
@@ -19284,7 +19077,7 @@ snapshots:
   http-proxy-middleware@2.0.12(@types/express@4.17.25):
     dependencies:
       '@types/http-proxy': 1.17.17
-      http-proxy: 1.18.1(debug@4.4.3)
+      http-proxy: 1.18.1
       is-glob: 4.0.3
       is-plain-obj: 3.0.0
       micromatch: 4.0.8
@@ -19294,22 +19087,10 @@ snapshots:
       - debug
     optional: true
 
-  http-proxy-middleware@3.0.11:
-    dependencies:
-      '@types/http-proxy': 1.17.17
-      debug: 4.4.3(supports-color@8.1.1)
-      http-proxy: 1.18.1(debug@4.4.3)
-      is-glob: 4.0.3
-      is-plain-object: 5.0.0
-      micromatch: 4.0.8
-    transitivePeerDependencies:
-      - supports-color
-    optional: true
-
-  http-proxy@1.18.1(debug@4.4.3):
+  http-proxy@1.18.1:
     dependencies:
       eventemitter3: 4.0.7
-      follow-redirects: 1.16.3(debug@4.4.3)
+      follow-redirects: 1.16.3
       requires-port: 1.0.0
     transitivePeerDependencies:
       - debug
@@ -19321,7 +19102,7 @@ snapshots:
       corser: 2.0.1
       he: 1.2.0
       html-encoding-sniffer: 3.0.0
-      http-proxy: 1.18.1(debug@4.4.3)
+      http-proxy: 1.18.1
       mime: 1.6.0
       minimist: 1.2.8
       opener: 1.5.2
@@ -19377,6 +19158,10 @@ snapshots:
     dependencies:
       safer-buffer: 2.1.2
 
+  iconv-lite@0.7.3:
+    dependencies:
+      safer-buffer: 2.1.2
+
   icss-utils@5.1.0(postcss@8.5.34):
     dependencies:
       postcss: 8.5.34
@@ -19392,8 +19177,6 @@ snapshots:
   ignore@7.0.12: {}
 
   ignore@7.0.17: {}
-
-  ignore@7.0.6: {}
 
   image-size@0.5.4:
     optional: true
@@ -19572,10 +19355,9 @@ snapshots:
     dependencies:
       isobject: 3.0.1
 
-  is-plain-object@5.0.0:
-    optional: true
-
   is-potential-custom-element-name@1.0.1: {}
+
+  is-promise@4.0.0: {}
 
   is-regex@1.2.1:
     dependencies:
@@ -19629,10 +19411,6 @@ snapshots:
       get-intrinsic: 1.3.0
 
   is-what@3.14.1: {}
-
-  is-wsl@3.1.0:
-    dependencies:
-      is-inside-container: 1.0.0
 
   is-wsl@3.1.1:
     dependencies:
@@ -20664,6 +20442,8 @@ snapshots:
       rfdc: 1.4.1
       wrap-ansi: 9.0.2
 
+  load-esm@1.0.3: {}
+
   loader-utils@2.0.4:
     dependencies:
       big.js: 5.2.2
@@ -20791,6 +20571,8 @@ snapshots:
 
   media-typer@0.3.0: {}
 
+  media-typer@1.1.1: {}
+
   memfs@3.5.3:
     dependencies:
       fs-monkey: 1.1.0
@@ -20821,13 +20603,17 @@ snapshots:
     dependencies:
       map-or-similar: 1.5.0
 
-  merge-descriptors@1.0.3: {}
+  merge-descriptors@1.0.3:
+    optional: true
+
+  merge-descriptors@2.0.0: {}
 
   merge-stream@2.0.0: {}
 
   merge2@1.4.1: {}
 
-  methods@1.1.2: {}
+  methods@1.1.2:
+    optional: true
 
   micromatch@4.0.8:
     dependencies:
@@ -20850,7 +20636,6 @@ snapshots:
   mime-types@3.0.2:
     dependencies:
       mime-db: 1.54.0
-    optional: true
 
   mime@1.6.0: {}
 
@@ -20864,9 +20649,10 @@ snapshots:
 
   min-indent@1.0.1: {}
 
-  mini-css-extract-plugin@2.4.7(webpack@5.113.0):
+  mini-css-extract-plugin@2.10.2(webpack@5.113.0):
     dependencies:
       schema-utils: 4.8.5(webpack@5.113.0)
+      tapable: 2.3.4
       webpack: 5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(esbuild@0.18.20)(postcss@8.5.34)(webpack-cli@7.3.1)
 
   minimalistic-assert@1.0.1: {}
@@ -20874,10 +20660,6 @@ snapshots:
   minimalistic-crypto-utils@1.0.1: {}
 
   minimatch@10.2.3:
-    dependencies:
-      brace-expansion: 5.1.0
-
-  minimatch@10.2.5:
     dependencies:
       brace-expansion: 5.1.0
 
@@ -20918,10 +20700,6 @@ snapshots:
 
   minipass@7.1.3: {}
 
-  mkdirp@0.5.6:
-    dependencies:
-      minimist: 1.2.8
-
   mlly@1.8.2:
     dependencies:
       acorn: 8.19.0
@@ -20931,7 +20709,8 @@ snapshots:
 
   mrmime@2.0.1: {}
 
-  ms@2.0.0: {}
+  ms@2.0.0:
+    optional: true
 
   ms@2.1.2: {}
 
@@ -20939,15 +20718,11 @@ snapshots:
 
   muggle-string@0.4.1: {}
 
-  multer@2.0.2:
+  multer@2.5.0:
     dependencies:
       append-field: 1.0.0
       busboy: 1.6.0
-      concat-stream: 2.0.0
-      mkdirp: 0.5.6
-      object-assign: 4.1.1
       type-is: 1.6.18
-      xtend: 4.0.2
 
   multicast-dns@7.2.5:
     dependencies:
@@ -20984,10 +20759,15 @@ snapshots:
       sax: 1.6.1
     optional: true
 
-  negotiator@0.6.3: {}
+  negotiator@0.6.3:
+    optional: true
 
   negotiator@0.6.4:
     optional: true
+
+  negotiator@1.1.0:
+    dependencies:
+      content-type: 2.1.0
 
   neo-async@2.6.2: {}
 
@@ -21088,118 +20868,6 @@ snapshots:
       boolbase: 1.0.0
 
   nwsapi@2.2.28: {}
-
-  nx@23.3.3(@swc/core@1.16.22(@swc/helpers@0.5.24)):
-    dependencies:
-      '@clack/core': 1.4.3
-      '@clack/prompts': 1.7.0
-      '@emnapi/core': 1.4.5
-      '@emnapi/runtime': 1.4.5
-      '@emnapi/wasi-threads': 1.0.4
-      '@jest/diff-sequences': 30.0.1
-      '@napi-rs/wasm-runtime': 0.2.4
-      '@tybys/wasm-util': 0.9.0
-      '@yarnpkg/lockfile': 1.1.0
-      '@zkochan/js-yaml': 0.0.7
-      ansi-regex: 5.0.1
-      ansi-styles: 4.3.0
-      argparse: 2.0.1
-      balanced-match: 4.0.3
-      base64-js: 1.5.1
-      bl: 4.1.0
-      brace-expansion: 5.0.12
-      buffer: 5.7.1
-      bundle-name: 4.1.0
-      chalk: 4.1.2
-      cli-cursor: 3.1.0
-      cli-spinners: 2.6.1
-      cliui: 8.0.1
-      clone: 1.0.4
-      color-convert: 2.0.1
-      color-name: 1.1.4
-      default-browser: 5.2.1
-      default-browser-id: 5.0.0
-      defaults: 1.0.4
-      define-lazy-prop: 3.0.0
-      dotenv: 16.4.7
-      dotenv-expand: 12.0.3
-      ejs: 5.0.1
-      emoji-regex: 8.0.0
-      end-of-stream: 1.4.5
-      escalade: 3.2.0
-      escape-string-regexp: 1.0.5
-      fast-string-truncated-width: 3.0.3
-      fast-string-width: 3.0.2
-      fast-wrap-ansi: 0.2.0
-      figures: 3.2.0
-      fs-constants: 1.0.0
-      get-caller-file: 2.0.5
-      has-flag: 4.0.0
-      ieee754: 1.2.1
-      ignore: 7.0.6
-      inherits: 2.0.4
-      is-docker: 3.0.0
-      is-fullwidth-code-point: 3.0.0
-      is-inside-container: 1.0.0
-      is-interactive: 1.0.0
-      is-unicode-supported: 0.1.0
-      is-wsl: 3.1.0
-      isexe: 2.0.0
-      json5: 2.2.3
-      jsonc-parser: 3.3.1
-      lines-and-columns: 2.0.3
-      log-symbols: 4.1.0
-      mimic-fn: 2.1.0
-      minimatch: 10.2.5
-      minimist: 1.2.8
-      npm-run-path: 4.0.1
-      once: 1.4.0
-      onetime: 5.1.2
-      open: 10.1.0
-      ora: 5.4.1
-      path-key: 3.1.1
-      picocolors: 1.1.1
-      readable-stream: 3.6.2
-      require-directory: 2.1.1
-      resolve.exports: 2.0.3
-      restore-cursor: 3.1.0
-      run-applescript: 7.0.0
-      safe-buffer: 5.2.1
-      semver: 7.8.5
-      signal-exit: 3.0.7
-      sisteransi: 1.0.5
-      smol-toml: 1.9.0
-      string-width: 4.2.3
-      string_decoder: 1.3.0
-      strip-ansi: 6.0.1
-      strip-bom: 3.0.0
-      supports-color: 7.2.0
-      tar-stream: 2.2.0
-      tmp: 0.2.7
-      tsconfig-paths: 4.2.0
-      tslib: 2.8.1
-      undici: 7.29.0
-      util-deprecate: 1.0.2
-      wcwidth: 1.0.1
-      which: 3.0.1
-      wrap-ansi: 7.0.0
-      wrappy: 1.0.2
-      y18n: 5.0.8
-      yaml: 2.9.0
-      yargs: 17.7.2
-      yargs-parser: 21.1.1
-    optionalDependencies:
-      '@nx/nx-darwin-arm64': 23.3.3
-      '@nx/nx-darwin-x64': 23.3.3
-      '@nx/nx-freebsd-x64': 23.3.3
-      '@nx/nx-linux-arm-gnueabihf': 23.3.3
-      '@nx/nx-linux-arm64-gnu': 23.3.3
-      '@nx/nx-linux-arm64-musl': 23.3.3
-      '@nx/nx-linux-x64-gnu': 23.3.3
-      '@nx/nx-linux-x64-musl': 23.3.3
-      '@nx/nx-win32-arm64-msvc': 23.3.3
-      '@nx/nx-win32-x64-msvc': 23.3.3
-      '@swc/core': 1.16.22(@swc/helpers@0.5.24)
 
   nx@24.1.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(typescript@6.0.3):
     dependencies:
@@ -21384,13 +21052,6 @@ snapshots:
   onetime@7.0.0:
     dependencies:
       mimic-function: 5.0.1
-
-  open@10.1.0:
-    dependencies:
-      default-browser: 5.5.1
-      define-lazy-prop: 3.0.0
-      is-inside-container: 1.0.0
-      is-wsl: 3.1.1
 
   open@10.2.0:
     dependencies:
@@ -21588,9 +21249,10 @@ snapshots:
       lru-cache: 11.5.4
       minipass: 7.1.3
 
-  path-to-regexp@0.1.13: {}
+  path-to-regexp@0.1.13:
+    optional: true
 
-  path-to-regexp@3.3.0: {}
+  path-to-regexp@8.4.2: {}
 
   path-type@4.0.0: {}
 
@@ -22073,10 +21735,6 @@ snapshots:
   pvutils@1.2.0:
     optional: true
 
-  qs@6.14.3:
-    dependencies:
-      side-channel: 1.1.1
-
   qs@6.16.2:
     dependencies:
       es-define-property: 1.0.1
@@ -22109,7 +21767,8 @@ snapshots:
       randombytes: 2.1.0
       safe-buffer: 5.2.1
 
-  range-parser@1.2.1: {}
+  range-parser@1.2.1:
+    optional: true
 
   range-parser@1.3.0: {}
 
@@ -22118,6 +21777,14 @@ snapshots:
       bytes: 3.1.2
       http-errors: 2.0.1
       iconv-lite: 0.4.24
+      unpipe: 1.0.0
+    optional: true
+
+  raw-body@3.0.2:
+    dependencies:
+      bytes: 3.1.2
+      http-errors: 2.0.1
+      iconv-lite: 0.7.3
       unpipe: 1.0.0
 
   react-docgen-typescript@2.4.0(typescript@6.0.3):
@@ -22231,8 +21898,6 @@ snapshots:
     dependencies:
       indent-string: 4.0.0
       strip-indent: 3.0.0
-
-  reflect-metadata@0.1.14: {}
 
   reflect-metadata@0.2.2: {}
 
@@ -22422,11 +22087,19 @@ snapshots:
       fsevents: 2.3.3
     optional: true
 
+  router@2.3.0:
+    dependencies:
+      debug: 4.4.3(supports-color@8.1.1)
+      depd: 2.0.0
+      is-promise: 4.0.0
+      parseurl: 1.3.3
+      path-to-regexp: 8.4.2
+    transitivePeerDependencies:
+      - supports-color
+
   rrweb-cssom@0.6.0: {}
 
   rrweb-cssom@0.8.0: {}
-
-  run-applescript@7.0.0: {}
 
   run-applescript@7.1.0: {}
 
@@ -22654,6 +22327,23 @@ snapshots:
       statuses: 2.0.2
     transitivePeerDependencies:
       - supports-color
+    optional: true
+
+  send@1.2.1:
+    dependencies:
+      debug: 4.4.3(supports-color@8.1.1)
+      encodeurl: 2.0.3
+      escape-html: 1.0.3
+      etag: 1.8.1
+      fresh: 2.0.0
+      http-errors: 2.0.1
+      mime-types: 3.0.2
+      ms: 2.1.3
+      on-finished: 2.4.2
+      range-parser: 1.3.0
+      statuses: 2.0.2
+    transitivePeerDependencies:
+      - supports-color
 
   serialize-javascript@7.1.4: {}
 
@@ -22676,6 +22366,16 @@ snapshots:
       escape-html: 1.0.3
       parseurl: 1.3.3
       send: 0.19.2
+    transitivePeerDependencies:
+      - supports-color
+    optional: true
+
+  serve-static@2.2.1:
+    dependencies:
+      encodeurl: 2.0.3
+      escape-html: 1.0.3
+      parseurl: 1.3.3
+      send: 1.2.1
     transitivePeerDependencies:
       - supports-color
 
@@ -22838,11 +22538,6 @@ snapshots:
       webpack: 5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(esbuild@0.18.20)(postcss@8.5.34)(webpack-cli@7.3.1)
 
   source-map-support@0.5.13:
-    dependencies:
-      buffer-from: 1.1.2
-      source-map: 0.6.1
-
-  source-map-support@0.5.19:
     dependencies:
       buffer-from: 1.1.2
       source-map: 0.6.1
@@ -23540,6 +23235,12 @@ snapshots:
       media-typer: 0.3.0
       mime-types: 2.1.35
 
+  type-is@2.1.0:
+    dependencies:
+      content-type: 2.1.0
+      media-typer: 1.1.1
+      mime-types: 3.0.2
+
   typed-array-buffer@1.0.3:
     dependencies:
       call-bound: 1.0.4
@@ -23573,8 +23274,6 @@ snapshots:
       reflect.getprototypeof: 1.0.10
 
   typed-assert@1.0.9: {}
-
-  typedarray@0.0.6: {}
 
   typeorm@0.3.31(babel-plugin-macros@3.1.0)(pg@8.23.1)(ts-node@10.9.1(@swc/core@1.16.22(@swc/helpers@0.5.24))(@types/node@18.19.99)(typescript@6.0.3)):
     dependencies:
@@ -23638,8 +23337,6 @@ snapshots:
       through: 2.3.8
 
   undici-types@5.26.5: {}
-
-  undici@7.29.0: {}
 
   undici@7.30.1: {}
 
@@ -23760,14 +23457,13 @@ snapshots:
 
   utila@0.4.0: {}
 
-  utils-merge@1.0.1: {}
+  utils-merge@1.0.1:
+    optional: true
 
   uuid@11.1.1: {}
 
   uuid@8.3.2:
     optional: true
-
-  uuid@9.0.1: {}
 
   v8-compile-cache-lib@3.0.1: {}
 

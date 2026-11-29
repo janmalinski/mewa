@@ -6,49 +6,24 @@
   "tags": [],
   "targets": {
     "build": {
-      "executor": "@nx/next:build",
-      "outputs": ["{options.outputPath}"],
-      "defaultConfiguration": "production",
-      "options": {
-        "outputPath": "dist/apps/website"
-      },
       "configurations": {
-        "development": {
-          "outputPath": "apps/website"
-        },
-        "production": {}
+        "development": {}
       }
     },
     "serve": {
-      "executor": "@nx/next:server",
       "defaultConfiguration": "development",
       "options": {
-        "buildTarget": "website:build",
-        "port": 4300,
-        "dev": true
+        "port": 4300
       },
       "configurations": {
-        "development": {
-          "buildTarget": "website:build:development",
-          "dev": true
-        },
-        "production": {
-          "buildTarget": "website:build:production",
-          "dev": false
-        }
+        "development": {},
+        "production": {}
       }
     },
     "export": {
       "executor": "@nx/next:export",
       "options": {
         "buildTarget": "website:build:production"
-      }
-    },
-    "test": {
-      "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
-      "options": {
-        "jestConfig": "apps/website/jest.config.ts"
       }
     },
     "lint": {
