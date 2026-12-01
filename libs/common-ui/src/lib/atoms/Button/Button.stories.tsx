@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from '@storybook/nextjs';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 
 import { Button } from './Button';
 
@@ -18,6 +18,9 @@ export const Default: Story = {
   },
 };
 
+
+export const _Button = () => <Button label="Click me" onClick={()=>alert('Clicked')} />
+
 export const Primary: Story = {
   args: {
     label: 'Hello',
@@ -33,3 +36,12 @@ export const Secondary: Story = {
     color: 'amethyst',
   },
 };
+
+export const Thirdly: Story = {
+  args: {
+    label: 'Hello',
+    bgColor: 'emerald',
+    color: 'amethyst',
+  },
+};
+
