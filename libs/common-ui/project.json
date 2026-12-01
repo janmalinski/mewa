@@ -43,7 +43,7 @@
         "parallel": false,
         "commands": [
           "nx build-storybook common-ui",
-          "npx chromatic --project-token=chpt_01cfabc054f4129 -d=dist/storybook/common-ui"
+          "npx chromatic --project-token=${TOKEN} -d=dist/storybook/common-ui"
         ]
       }
     }
