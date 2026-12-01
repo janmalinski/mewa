@@ -2,7 +2,9 @@
   "name": "@ems/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    
+  },
   "private": true,
   "dependencies": {
     "@nestjs/common": "^11.2.12",
@@ -73,6 +75,7 @@
     "@vitest/ui": "5.1.2",
     "autoprefixer": "^10.4.14",
     "babel-jest": "30.3.0",
+    "chromatic": "^18.15.5",
     "cypress": "^16.0.0",
     "eslint": "9.9.1",
     "eslint-config-next": "^15",

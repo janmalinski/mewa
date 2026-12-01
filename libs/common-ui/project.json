@@ -36,6 +36,16 @@
           "command": "storybook build -c libs/common-ui/.storybook -o dist/storybook/common-ui --quiet"
         }
       }
+    }, 
+    "chromatic": {
+      "executor": "nx:run-commands",
+      "options": {
+        "parallel": false,
+        "commands": [
+          "nx build-storybook common-ui",
+          "npx chromatic --project-token=chpt_01cfabc054f4129 -d=dist/storybook/common-ui"
+        ]
+      }
     }
   }
 }
