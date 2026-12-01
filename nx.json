@@ -148,5 +148,6 @@
         "libs/common-ui/**/*"
       ]
     }
-  ]
+  ],
+  "analytics": false
 }
