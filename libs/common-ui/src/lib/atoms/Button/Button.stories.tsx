@@ -45,3 +45,10 @@ export const Thirdly: Story = {
   },
 };
 
+export const Quaternary: Story = {
+  args: {
+    label: 'Hello habibi',
+    bgColor: 'alizarin',
+    color: 'amethyst',
+  },
+};
