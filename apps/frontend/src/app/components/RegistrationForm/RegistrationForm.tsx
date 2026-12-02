@@ -1,32 +1,34 @@
-import { SubmitEventHandler, useState } from 'react';
+import { SubmitEventHandler, useRef } from 'react';
 import { Button } from '@ems/common-ui';
 
 import './RegistrationForm.module.css';
 
 export const RegistrationForm = () => {
-  const [firstName, setFirstName] = useState('');
-  const [lastName, setLastName] = useState('');
-  const [age, setAge] = useState(0);
+
+const firstNameRef = useRef<HTMLInputElement>(null);
+const lastNameRef = useRef<HTMLInputElement>(null);
+const ageRef = useRef<HTMLInputElement>(null)
 
   const handleSubmit: SubmitEventHandler = (event) => {
     event.preventDefault();
-    console.log({ firstName, lastName, age });
+    console.log({ firstName: firstNameRef.current?.value, lastName: lastNameRef.current?.value, age: ageRef.current?.value });
   };
 
+  
   return (
     <form onSubmit={handleSubmit}>
       <div>
         <label htmlFor="firstName">First name: </label>
         <input
           id="firstName"
-          onChange={(event) => setFirstName(event.target.value)}
+          ref={firstNameRef}
         />
       </div>
       <div>
         <label htmlFor="lastName">Last name: </label>
         <input
           id="lastName"
-          onChange={(event) => setLastName(event.target.value)}
+          ref={lastNameRef}
         />
       </div>
       <div>
@@ -34,7 +36,7 @@ export const RegistrationForm = () => {
         <input
           id="age"
           type="number"
-          onChange={(event) => setAge(parseInt(event.target.value, 10))}
+          ref={ageRef}
         />
       </div>
       <Button type="submit" label="Send" />
